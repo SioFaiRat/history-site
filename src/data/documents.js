@@ -67,6 +67,15 @@ export const documents = [
   cityId: 'murmansk',
   date: '1941-06-29'
 },
+  // Тула
+{
+  id: 'tula-fond-r2230',
+  title: 'Ф. Р-2230. Коллекция документов Великой Отечественной войны Советского Союза против фашистской Германии 1941–1945 гг.',
+  archiveSource: 'ГАТО (Государственный архив Тульской области), фонд Р-2230',
+  scanUrl: 'https://gato.tularegion.ru/stocks/27442',
+  cityId: 'tula',
+  date: '1942'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
