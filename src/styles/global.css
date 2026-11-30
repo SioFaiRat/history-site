@@ -174,3 +174,55 @@ body {
 }
   background: #fafafa;
 }
+/* Шапка сайта */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #1a1a1a;
+  border-bottom: 2px solid #d4af37;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header__logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.site-header__logo:hover {
+  color: #ffd700;
+}
+
+.site-header__nav {
+  display: flex;
+  gap: 24px;
+}
+
+.site-header__link {
+  color: #e8e6e3;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.site-header__link:hover {
+  background: #333;
+  color: #ffd700;
+}
+
+.site-header__link.active {
+  background: #d4af37;
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+.layout__main {
+  min-height: calc(100vh - 60px);
+}
