@@ -19,6 +19,7 @@ export default function HeroMap() {
       zoom={4}
       scrollWheelZoom={true}
       style={{ height: '100%', width: '100%' }}
+      attributionControl={false}
     >
       <LayersControl position="topright">
         {/* Современная карта */}
@@ -63,3 +64,11 @@ export default function HeroMap() {
     </MapContainer>
   );
 }
+<div className="leaflet-bottom leaflet-right">
+    <div className="leaflet-control-attribution leaflet-control">
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
+        © OpenStreetMap
+      </a>
+    </div>
+  </div>
+</MapContainer>
