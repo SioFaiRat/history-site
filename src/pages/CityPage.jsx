@@ -23,6 +23,8 @@ function daysBetween(startISO, endISO) {
 
 function formatDate(iso) {
   if (!iso) return '—';
+  // Если это просто год вида "1942" — выводим как есть, не выдумывая день
+  if (/^\d{4}$/.test(iso)) return iso;
   try {
     return new Date(iso).toLocaleDateString('ru-RU', {
       day: 'numeric',
