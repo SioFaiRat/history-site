@@ -93,6 +93,31 @@ export const documents = [
   cityId: 'minsk',
   date: '1941-06-22'
 },
+  // Севастополь
+{
+  id: 'sevastopol-act-childhome',
+  title: 'Акт № 1 по расследованию злодеяний в организованном по приказу германских оккупационных властей детском доме и доме старости',
+  archiveSource: 'Президентская библиотека им. Б. Н. Ельцина (docs.historyrussia.org)',
+  scanUrl: 'https://docs.historyrussia.org/ru/indexes/values/959772',
+  cityId: 'sevastopol',
+  date: '1944-06-28'
+},
+{
+  id: 'sevastopol-act-uchkuevka',
+  title: 'Акт о расправе немецких солдат над мирными жителями города Севастополя (Учкуевка)',
+  archiveSource: 'Президентская библиотека им. Б. Н. Ельцина (docs.historyrussia.org)',
+  scanUrl: 'https://docs.historyrussia.org/ru/indexes/values/959772',
+  cityId: 'sevastopol',
+  date: '1942-06-20'
+},
+{
+  id: 'sevastopol-za-rodinu',
+  title: 'Выпуск № 20 газеты «За Родину», издававшейся Севастопольской коммунистической подпольной организацией в тылу немцев',
+  archiveSource: 'Президентская библиотека им. Б. Н. Ельцина (docs.historyrussia.org)',
+  scanUrl: 'https://docs.historyrussia.org/ru/indexes/values/959772',
+  cityId: 'sevastopol',
+  date: '1943-11-26'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
