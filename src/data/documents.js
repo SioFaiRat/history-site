@@ -118,6 +118,15 @@ export const documents = [
   cityId: 'sevastopol',
   date: '1943-11-26'
 },
+  // Керчь
+{
+  id: 'kerch-adzhimushkay-smersh',
+  title: 'Докладная записка о фактах массового истребления советских людей, скрывавшихся в каменоломнях Аджимушкай',
+  archiveSource: 'УФСБ по РК и Севастополю, проект «Без срока давности»; нач. УКР «Смерш» ОПА ген.-майор М. Белкин — В. Абакумову',
+  scanUrl: 'https://xn--80aabgieomn8afgsnjq.xn--p1ai/rassekrecheny-dokumenty-o-tragedii-adzhimushkajskih-kamenolomen/',
+  cityId: 'kerch',
+  date: '1944-03-29'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
