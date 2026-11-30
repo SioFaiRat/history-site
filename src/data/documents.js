@@ -168,6 +168,31 @@ export const documents = [
   cityId: 'novorossiysk',
   date: '1943-04-17'
 },
+  // Киев
+{
+  id: 'kiev-liberation-order-1943',
+  title: 'Приказ Верховного Главнокомандующего об освобождении Киева (6 ноября 1943)',
+  archiveSource: 'Официальный сайт Президента Украины (president.gov.ua)',
+  scanUrl: 'https://www.president.gov.ua/',
+  cityId: 'kiev',
+  date: '1943-11-06'
+},
+{
+  id: 'kiev-hero-title-1965',
+  title: 'Указ Президиума Верховного Совета СССР о присвоении Киеву звания «Город-герой»',
+  archiveSource: 'Ведомости Верховного Совета СССР, 1965',
+  scanUrl: 'https://www.president.gov.ua/',
+  cityId: 'kiev',
+  date: '1965-05-08'
+},
+{
+  id: 'kiev-defense-1941',
+  title: 'Документы Киевской оборонительной операции (июль–сентябрь 1941)',
+  archiveSource: 'ЦДАВО Украины (шифр фонда уточнить)',
+  scanUrl: 'https://archives.gov.ua/',
+  cityId: 'kiev',
+  date: '1941-07-07'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
