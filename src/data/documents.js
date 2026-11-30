@@ -76,6 +76,23 @@ export const documents = [
   cityId: 'tula',
   date: '1942'
 },
+  // Минск
+{
+  id: 'minsk-liberation-order',
+  title: 'Приказ Верховного Главнокомандующего об освобождении Минска (3 июля 1944)',
+  archiveSource: 'Официальный сайт Президента Республики Беларусь',
+  scanUrl: 'https://president.gov.by/ru/',
+  cityId: 'minsk',
+  date: '1944-07-03'
+},
+{
+  id: 'minsk-partisan-documents',
+  title: 'Документы Минского подполья и партизанского движения (1941–1944)',
+  archiveSource: 'Национальный архив Республики Беларусь',
+  scanUrl: 'https://archives.gov.by/',
+  cityId: 'minsk',
+  date: '1941-06-22'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
