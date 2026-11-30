@@ -127,6 +127,47 @@ export const documents = [
   cityId: 'kerch',
   date: '1944-03-29'
 },
+  // Новороссийск
+{
+  id: 'novorossiysk-komendatura-order',
+  title: 'Приказ немецкой комендатуры о выезде из Новороссийска',
+  archiveSource: 'ГА РФ. Ф. Р-7021. Оп. 148. Д. 61. Л. 4',
+  scanUrl: 'https://statearchive.ru/tests/24.html',
+  cityId: 'novorossiysk',
+  date: '1942-12-29'
+},
+{
+  id: 'novorossiysk-act-zverstva',
+  title: 'Из акта о зверствах немецко-фашистских захватчиков и их сообщников, учиненных ими за период нахождения в городе Новороссийске',
+  archiveSource: 'ГА РФ. Ф. Р-7021. Оп. 16. Д. 11. Л. 9',
+  scanUrl: 'https://statearchive.ru/tests/24.html',
+  cityId: 'novorossiysk',
+  date: '1943-10-18'
+},
+{
+  id: 'novorossiysk-protokol-kapustin',
+  title: 'Протокол опроса жителя Новороссийска Капустина Александра Семеновича',
+  archiveSource: 'ГА РФ. Ф. Р-7021. Оп. 16. Д. 11. Л. 51-51об.',
+  scanUrl: 'https://statearchive.ru/tests/24.html',
+  cityId: 'novorossiysk',
+  date: '1943-09-22'
+},
+{
+  id: 'novorossiysk-act-vladimirovka',
+  title: 'Акт Краснодарской краевой комиссии Чрезвычайной государственной комиссии о злодеяниях немецких захватчиков и их пособников',
+  archiveSource: 'ГА РФ. Ф. Р-7021. Оп. 16. Д. 587. Л. 2-2об.',
+  scanUrl: 'https://statearchive.ru/tests/24.html',
+  cityId: 'novorossiysk',
+  date: '1945-01-02'
+},
+{
+  id: 'novorossiysk-ukaz-kunikov',
+  title: 'Указ Президиума Верховного совета СССР о присвоении звания Героя Советского Союза начальствующему составу Красной армии (Ц. Л. Куникову — посмертно)',
+  archiveSource: 'ГА РФ. Ф. Р-7523. Оп. 4. Д. 175. Л. 196',
+  scanUrl: 'https://statearchive.ru/tests/24.html',
+  cityId: 'novorossiysk',
+  date: '1943-04-17'
+},
 ];
 
 export const getDocumentsByCity = (cityId) =>
