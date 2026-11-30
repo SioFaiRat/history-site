@@ -43,7 +43,7 @@ export const cities = [
     coordinates: [48.7080, 44.5133],
     defenseStart: '1942-07-17',
     defenseEnd: '1943-02-02',
-    awardDate: '1945-05-01',
+    awardDate: '1945-05-08',
     shortDescription:
       'Коренной перелом в ходе войны. Ожесточённые бои за каждый дом, окружение и разгром 6-й армии Паулюса.',
     facts: {
@@ -58,7 +58,7 @@ export const cities = [
     coordinates: [44.6154, 33.5286],
     defenseStart: '1941-10-30',
     defenseEnd: '1942-07-04',
-    awardDate: '1945-05-01',
+    awardDate: '1945-05-08',
     shortDescription:
       '250 дней обороны главной базы Черноморского флота. Город выдержал осаду с суши, моря и воздуха.',
     facts: {
@@ -73,7 +73,7 @@ export const cities = [
     coordinates: [46.4846, 30.7226],
     defenseStart: '1941-08-05',
     defenseEnd: '1941-10-16',
-    awardDate: '1945-05-01',
+    awardDate: '1945-05-08',
     shortDescription:
       '73 дня героической обороны при полной изоляции с суши. Приморская армия держалась благодаря поддержке флота.',
     facts: {
@@ -88,7 +88,7 @@ export const cities = [
     coordinates: [50.4501, 30.5234],
     defenseStart: '1941-07-07',
     defenseEnd: '1941-09-19',
-    awardDate: '1945-05-01',
+    awardDate: '1945-05-08',
     shortDescription:
       'Более двух месяцев обороны Киева Юго-Западным фронтом. Освобождён 6 ноября 1943 года.',
     facts: {
@@ -118,7 +118,7 @@ export const cities = [
     coordinates: [45.3562, 36.4674],
     defenseStart: '1941-10-18',
     defenseEnd: '1942-05-19',
-    awardDate: '1973-12-14',
+    awardDate: '1973-09-14',
     shortDescription:
       'Оборона Керченско-Феодосийского десанта и подземная эпопея Аджимушкая, продолжавшаяся месяцами после падения города.',
     facts: {
@@ -133,7 +133,7 @@ export const cities = [
     coordinates: [44.7235, 37.7687],
     defenseStart: '1941-07-25',
     defenseEnd: '1943-09-16',
-    awardDate: '1973-12-14',
+    awardDate: '1973-09-14',
     shortDescription:
       '«Малая земля» — легендарный плацдарм, удержанный 225 дней и ставший отправной точкой освобождения города.',
     facts: {
