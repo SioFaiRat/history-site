@@ -258,6 +258,102 @@ body {
   top: 70px !important; /* Высота шапки + небольшой отступ */
 }
 
+```css
+:root {
+  --red: #7a1a1a;
+  --red-dark: #4a0e0e;
+  --red-light: #a52a2a;
+  --black: #141212;
+  --beige: #efe6d2;
+  --beige-dark: #d9ccb0;
+  --text: #2a2220;
+  --muted: #6e6257;
+}
+
+body {
+  background-color: var(--beige);
+  color: var(--text);
+}
+
+.site-header {
+  background: var(--black);
+  border-bottom: 2px solid var(--red);
+}
+
+.site-header__logo {
+  color: var(--beige);
+}
+
+.site-header__logo:hover {
+  color: var(--red-light);
+}
+
+.site-header__link:hover {
+  background: #2a2525;
+  color: var(--beige);
+}
+
+.site-header__link.active {
+  background: var(--red);
+  color: var(--beige);
+}
+
+.site-footer {
+  background: var(--black);
+  border-top: 3px solid var(--red);
+  color: var(--beige-dark);
+}
+
+.city-card {
+  background: #f8f3e8;
+  border: 1px solid var(--beige-dark);
+  border-top: 3px solid var(--red);
+}
+
+.city-card:hover {
+  box-shadow: 0 6px 16px rgba(74, 14, 14, 0.2);
+}
+
+.city-page {
+  background: #f8f3e8;
+}
+
+.tab.active {
+  border-bottom-color: var(--red);
+  color: var(--red-dark);
+}
+
+.back-link {
+  color: var(--red);
+}
+
+.star-marker {
+  color: var(--red);
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.8);
+}
+
+.star-marker:hover {
+  color: var(--red-light);
+}
+
+.popup-link {
+  color: var(--red);
+}
+
+.popup-link:hover {
+  color: var(--red-dark);
+}
+
+.commander-card {
+  background: var(--black);
+  border: 1px solid var(--red-dark);
+}
+
+.commander-role {
+  color: var(--red-light);
+}
+```
+
 .leaflet-top.leaflet-left {
   top: 70px !important;
 }
