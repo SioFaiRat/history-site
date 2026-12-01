@@ -10,7 +10,7 @@ export const heroes = [
     branch: 'Сухопутные войска',
     cityId: 'brest',
     biography: 'Один из руководителей обороны Брестской крепости, комиссар 44-го стрелкового полка.',
-    photoUrl: '/images/geroi/goloshokin.webp',
+    photoUrl: '/images/geroi/Goloshhekin_3.jpg',
   },
   {
     id: 'kizhevatov',
