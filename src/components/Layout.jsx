@@ -3,41 +3,22 @@ import { Outlet, Link } from 'react-router-dom';
 import AudioPlayer from './AudioPlayer';
 
 export default function Layout() {
-  return (
-    <div className="layout">
-      <Header />
-      <AudioPlayer /> {/* Добавь сюда */}
-      <main className="layout__main">
-        <Outlet />
-      </main>
-    </div>
-  );
-}
-
-export default function Layout() {
   const [isHeaderVisible, setIsHeaderVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
 
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
-
       if (currentScrollY > lastScrollY && currentScrollY > 100) {
-        // Прокрутка вниз — скрываем шапку
         setIsHeaderVisible(false);
       } else {
-        // Прокрутка вверх — показываем шапку
         setIsHeaderVisible(true);
       }
-
       setLastScrollY(currentScrollY);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
+    return () => window.removeEventListener('scroll', handleScroll);
   }, [lastScrollY]);
 
   return (
@@ -52,6 +33,8 @@ export default function Layout() {
           <Link to="/compare" className="site-header__link">Сравнение</Link>
         </nav>
       </header>
+
+      <AudioPlayer />
 
       <main className="layout__main">
         <Outlet />
