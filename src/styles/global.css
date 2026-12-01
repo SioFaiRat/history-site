@@ -226,3 +226,29 @@ body {
 .layout__main {
   min-height: calc(100vh - 60px);
 }
+.commander-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.commander-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.commander-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.commander-role {
+  color: #d4af37;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
