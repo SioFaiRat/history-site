@@ -14,7 +14,7 @@ export const commanders = [
     role: 'Лейтенант, начальник 9-й пограничной заставы',
     cityId: 'brest',
     biography: 'Один из руководителей обороны Тереспольских ворот Брестской крепости. Погиб в бою. Герой Советского Союза (посмертно, 1957).',
-    photoUrl: '/images/geroi/kizhevatov.jpg'
+    photoUrl: '/images/comanders/kizhevatov.jpg'
   },
   {
     id: 'fomin-brest',
