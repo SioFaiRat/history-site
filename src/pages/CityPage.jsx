@@ -122,41 +122,43 @@ export default function CityPage() {
           </div>
         )}
 
-        {tab === 'heroes' && (
-          <div>
-            <p className="tab-hint">
-              Герои — уроженцы города, данные подгружаются из Wikidata.
+       {tab === 'heroes' && (
+        <div>
+          <p className="tab-hint">
+            Герои — уроженцы города, данные подгружаются из Wikidata.
+          </p>
+          {isLoading ? (
+            <p>Загрузка данных...</p>
+          ) : heroes.length === 0 ? (
+            <p>
+              Данные о героях-уроженцах для этого города в Wikidata не найдены.
             </p>
-            {isLoading ? (
-              <p>Загрузка данных...</p>
-            ) : heroes.length === 0 ? (
-              <p>
-                Данные о героях-уроженцах для этого города в Wikidata не найдены.
-                Возможно, список будет пополнен позже из локальной базы.
-              </p>
-            ) : (
-              <div className="hero-grid">
-                {heroes.map((h) => (
-                  <article key={h.id} className="hero-card">
-                    {h.photoUrl && (
-                      <img
-                        src={`${import.meta.env.BASE_URL}${h.photoUrl.replace(/^\//, '')}`}
-                        alt={h.name}
-                        className="hero-photo"
-                        loading="lazy"
-                        />
-                )}
-                <div className="hero-card__body">
-                  <h3>{h.name}</h3>
-                  <p className="hero-rank">{h.rank}</p>
-                  <p className="hero-bio">{h.biography}</p>
-                  {h.source && (
-                    <small className="hero-source">Источник: {h.source}</small>
+          ) : (
+            <div className="hero-grid">
+              {heroes.map((h) => (
+                <article key={h.id} className="hero-card">
+                  {h.photoUrl && (
+                    <img
+                      src={`${import.meta.env.BASE_URL}${h.photoUrl.replace(/^\//, '')}`}
+                      alt={h.name}
+                      className="hero-photo"
+                      loading="lazy"
+                    />
                   )}
-                </div>
-              </article>
-            ))}
+                  <div className="hero-card__body">
+                    <h3>{h.name}</h3>
+                    <p className="hero-rank">{h.rank}</p>
+                    <p className="hero-bio">{h.biography}</p>
+                    {h.source && (
+                      <small className="hero-source">Источник: {h.source}</small>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
         </div>
+      )}
             
         {tab === 'monuments' && (
           <div className="monument-grid">
