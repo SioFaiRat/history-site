@@ -4,37 +4,10 @@ import { getCityById } from '../data/cities';
 import { getMonumentsByCity } from '../data/monuments';
 import { getDocumentsByCity } from '../data/documents';
 import { getEventsByCity } from '../data/events';
-import { fetchHeroesFromWikidata } from '../services/wikidata';
 import { getHeroesByCity } from '../data/heroes';
 import { getCommandersByCity } from '../data/commanders';
+import { fetchHeroesFromWikidata } from '../services/wikidata';
 
-// В компоненте:
-const commanders = getCommandersByCity(cityId);
-
-// Новая вкладка в массиве TABS:
-{ id: 'commanders', label: 'Ключевые фигуры' }
-
-// Секция:
-{tab === 'commanders' && (
-  <div>
-    {commanders.length === 0 ? (
-      <p>Информация о ключевых фигурах обороны этого города пока не добавлена.</p>
-    ) : (
-      <div className="commander-grid">
-        {commanders.map((c) => (
-          <article key={c.id} className="commander-card">
-            {c.photoUrl && (
-              <img src={c.photoUrl} alt={c.name} className="commander-photo" />
-            )}
-            <h3>{c.name}</h3>
-            <p className="commander-role">{c.role}</p>
-            <p className="commander-bio">{c.biography}</p>
-          </article>
-        ))}
-      </div>
-    )}
-  </div>
-)}
 const TABS = [
   { id: 'history', label: 'История' },
   { id: 'heroes', label: 'Герои' },
@@ -52,7 +25,6 @@ function daysBetween(startISO, endISO) {
 
 function formatDate(iso) {
   if (!iso) return '—';
-  // Если это просто год вида "1942" — выводим как есть, не выдумывая день
   if (/^\d{4}$/.test(iso)) return iso;
   try {
     return new Date(iso).toLocaleDateString('ru-RU', {
@@ -70,33 +42,31 @@ export default function CityPage() {
   const city = getCityById(cityId);
   const [tab, setTab] = useState('history');
 
-  // Состояния для героев из API
   const [heroes, setHeroes] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
 
   useEffect(() => {
-  if (!cityId) return;
-  setIsLoading(true);
-  setHeroes([]);
-  
-  fetchHeroesFromWikidata(cityId)
-    .then((apiData) => {
-      if (apiData.length > 0) {
-        setHeroes(apiData);
-      } else {
-        // Fallback на локальную базу
-        console.log(`Wikidata вернул пусто для ${cityId}, используем локальную базу`);
+    if (!cityId) return;
+    setIsLoading(true);
+    setHeroes([]);
+    
+    fetchHeroesFromWikidata(cityId)
+      .then((apiData) => {
+        if (apiData.length > 0) {
+          setHeroes(apiData);
+        } else {
+          console.log(`Wikidata вернул пусто для ${cityId}, используем локальную базу`);
+          setHeroes(getHeroesByCity(cityId));
+        }
+        setIsLoading(false);
+      })
+      .catch((err) => {
+        console.error('Ошибка Wikidata, используем локальную базу:', err);
         setHeroes(getHeroesByCity(cityId));
-      }
-      setIsLoading(false);
-    })
-    .catch((err) => {
-      console.error('Ошибка Wikidata, используем локальную базу:', err);
-      setHeroes(getHeroesByCity(cityId));
-      setIsLoading(false);
-    });
-}, [cityId]);
-  // Если город не найден в базе — показываем заглушку
+        setIsLoading(false);
+      });
+  }, [cityId]);
+
   if (!city) {
     return (
       <div className="city-page">
@@ -109,7 +79,8 @@ export default function CityPage() {
   const monuments = getMonumentsByCity(cityId);
   const documents = getDocumentsByCity(cityId);
   const events = getEventsByCity(cityId);
-  const defenseDays = daysBetween(city.defenseStart, city.defenseEnd);
+  const commanders = getCommandersByCity(cityId);
+  const defenseDays = city.defenseDays || daysBetween(city.defenseStart, city.defenseEnd);
 
   return (
     <div className="city-page">
@@ -243,6 +214,27 @@ export default function CityPage() {
               <dd>{documents.length}</dd>
             </div>
           </dl>
+        )}
+
+        {tab === 'commanders' && (
+          <div>
+            {commanders.length === 0 ? (
+              <p>Информация о ключевых фигурах обороны этого города пока не добавлена.</p>
+            ) : (
+              <div className="commander-grid">
+                {commanders.map((c) => (
+                  <article key={c.id} className="commander-card">
+                    {c.photoUrl && (
+                      <img src={c.photoUrl} alt={c.name} className="commander-photo" />
+                    )}
+                    <h3>{c.name}</h3>
+                    <p className="commander-role">{c.role}</p>
+                    <p className="commander-bio">{c.biography}</p>
+                  </article>
+                ))}
+              </div>
+            )}
+          </div>
         )}
       </section>
 
