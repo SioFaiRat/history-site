@@ -1,4 +1,4 @@
-import { MapContainer, TileLayer, Marker, Popup, LayersControl } from 'react-leaflet';
+import { MapContainer, TileLayer, Marker, Popup, LayersControl, ZoomControl } from 'react-leaflet';
 import L from 'leaflet';
 import { Link } from 'react-router-dom';
 import { cities } from '../data/cities';
@@ -18,9 +18,10 @@ export default function HeroMap() {
       zoom={4}
       scrollWheelZoom={true}
       style={{ height: '100%', width: '100%' }}
-      attributionControl={false} // Отключаем стандартную атрибуцию
+      zoomControl={false}
+      attributionControl={false}
     >
-      <LayersControl position="topright">
+      <LayersControl position="bottomleft">
         <LayersControl.BaseLayer checked name="Современная карта">
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
@@ -36,6 +37,8 @@ export default function HeroMap() {
           />
         </LayersControl.BaseLayer>
       </LayersControl>
+
+      <ZoomControl position="bottomright" />
 
       {cities.map((city) => (
         <Marker
@@ -58,7 +61,6 @@ export default function HeroMap() {
         </Marker>
       ))}
 
-      {/* Ручная атрибуция — в самом конце, после всех маркеров */}
       <div className="leaflet-bottom leaflet-right">
         <div className="leaflet-control-attribution leaflet-control">
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
