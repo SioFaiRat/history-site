@@ -45,7 +45,7 @@ export const heroes = [
     branch: 'Сухопутные войска',
     cityId: 'volgograd',
     biography: 'Командующий 62-й армией в Сталинграде. Под его началом армия удержала город в боях за каждую улицу и дом.',
-    photoUrl: '/images/geroi/chuykov.jpg',
+    photoUrl: '/images/geroi/chuikov.jpg',
   },
   {
     id: 'pavlov',
