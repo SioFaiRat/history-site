@@ -98,16 +98,61 @@ body {
   font-weight: bold;
 }
 
+/* Сетка карточек героев */
 .hero-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 20px;
+  margin-top: 16px;
 }
 
+/* Карточка героя */
 .hero-card {
-  border: 1px solid #eee;
-  padding: 15px;
-  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Фото героя — главное: фиксированная высота + cover */
+.hero-photo {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center top;
+  background: #2a2a2a;
+  display: block;
+}
+
+/* Текст под фото */
+.hero-card__body {
+  padding: 14px 16px 16px;
+}
+
+.hero-card__body h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #d4af37;
+}
+
+.hero-rank {
+  margin: 0 0 10px;
+  color: #888;
+  font-size: 13px;
+}
+
+.hero-bio {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hero-source {
+  color: #666;
+  font-size: 12px;
+}
 
   /* Стили для маркеров-звёзд */
 .star-marker {
