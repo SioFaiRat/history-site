@@ -122,44 +122,44 @@ export default function CityPage() {
           </div>
         )}
 
-       {tab === 'heroes' && (
-        <div>
-          <p className="tab-hint">
-            Герои — уроженцы города, данные подгружаются из Wikidata.
-          </p>
-          {isLoading ? (
-            <p>Загрузка данных...</p>
-          ) : heroes.length === 0 ? (
-            <p>
-              Данные о героях-уроженцах для этого города в Wikidata не найдены.
+        {tab === 'heroes' && (
+          <div>
+            <p className="tab-hint">
+              Герои — уроженцы города, данные подгружаются из Wikidata.
             </p>
-          ) : (
-            <div className="hero-grid">
-              {heroes.map((h) => (
-                <article key={h.id} className="hero-card">
-                  {h.photoUrl && (
-                    <img
-                      src={`${import.meta.env.BASE_URL}${h.photoUrl.replace(/^\//, '')}`}
-                      alt={h.name}
-                      className="hero-photo"
-                      loading="lazy"
-                    />
-                  )}
-                  <div className="hero-card__body">
-                    <h3>{h.name}</h3>
-                    <p className="hero-rank">{h.rank}</p>
-                    <p className="hero-bio">{h.biography}</p>
-                    {h.source && (
-                      <small className="hero-source">Источник: {h.source}</small>
+            {isLoading ? (
+              <p>Загрузка данных...</p>
+            ) : heroes.length === 0 ? (
+              <p>
+                Данные о героях-уроженцах для этого города в Wikidata не найдены.
+              </p>
+            ) : (
+              <div className="hero-grid">
+                {heroes.map((h) => (
+                  <article key={h.id} className="hero-card">
+                    {h.photoUrl && (
+                      <img
+                        src={`${import.meta.env.BASE_URL}${h.photoUrl.replace(/^\//, '')}`}
+                        alt={h.name}
+                        className="hero-photo"
+                        loading="lazy"
+                      />
                     )}
-                  </div>
-                </article>
-              ))}
-            </div>
-          )}
-        </div>
-      )}
-            
+                    <div className="hero-card__body">
+                      <h3>{h.name}</h3>
+                      <p className="hero-rank">{h.rank}</p>
+                      <p className="hero-bio">{h.biography}</p>
+                      {h.source && (
+                        <small className="hero-source">Источник: {h.source}</small>
+                      )}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
         {tab === 'monuments' && (
           <div className="monument-grid">
             {monuments.length === 0 ? (
@@ -168,7 +168,11 @@ export default function CityPage() {
               monuments.map((m) => (
                 <article key={m.id} className="monument-card">
                   {m.photoUrl && (
-                    <img src={m.photoUrl} alt={m.name} className="monument-photo" />
+                    <img
+                      src={`${import.meta.env.BASE_URL}${m.photoUrl.replace(/^\//, '')}`}
+                      alt={m.name}
+                      className="monument-photo"
+                    />
                   )}
                   <h3>{m.name}</h3>
                   <p>{m.description}</p>
@@ -233,7 +237,11 @@ export default function CityPage() {
                 {commanders.map((c) => (
                   <article key={c.id} className="commander-card">
                     {c.photoUrl && (
-                      <img src={c.photoUrl} alt={c.name} className="commander-photo" />
+                      <img
+                        src={`${import.meta.env.BASE_URL}${c.photoUrl.replace(/^\//, '')}`}
+                        alt={c.name}
+                        className="commander-photo"
+                      />
                     )}
                     <h3>{c.name}</h3>
                     <p className="commander-role">{c.role}</p>
