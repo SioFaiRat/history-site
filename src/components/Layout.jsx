@@ -1,5 +1,18 @@
 import { useState, useEffect } from 'react';
 import { Outlet, Link } from 'react-router-dom';
+import AudioPlayer from './AudioPlayer';
+
+export default function Layout() {
+  return (
+    <div className="layout">
+      <Header />
+      <AudioPlayer /> {/* Добавь сюда */}
+      <main className="layout__main">
+        <Outlet />
+      </main>
+    </div>
+  );
+}
 
 export default function Layout() {
   const [isHeaderVisible, setIsHeaderVisible] = useState(true);
