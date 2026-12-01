@@ -13,14 +13,15 @@ const starIcon = L.divIcon({
 
 export default function HeroMap() {
   return (
-    <MapContainer
-      center={[54, 35]}
-      zoom={4}
-      scrollWheelZoom={true}
-      style={{ height: '100%', width: '100%' }}
-      zoomControl={false}
-      attributionControl={false}
-    >
+    <div className="map-container">
+      <MapContainer
+        center={[54, 35]}
+        zoom={4}
+        scrollWheelZoom={true}
+        style={{ height: '100%', width: '100%' }}
+        zoomControl={false}
+        attributionControl={false}
+      >
       <LayersControl position="bottomleft">
         <LayersControl.BaseLayer checked name="Современная карта">
           <TileLayer
