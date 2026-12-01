@@ -1,7 +1,5 @@
-import { Outlet, Link } from 'react-router-dom';
 import { Outlet } from 'react-router-dom';
 import Header from './Header';
-
 
 export default function Layout() {
   return (
@@ -10,31 +8,6 @@ export default function Layout() {
       <main className="layout__main">
         <Outlet />
       </main>
-    </div>
-  );
-}
-
-
-
-
-export default function Layout() {
-  return (
-    <div className="layout">
-      <header className="site-header">
-        <Link to="/" className="logo">
-          ★ Города-герои
-        </Link>
-        <nav className="main-nav">
-          <Link to="/">Карта</Link>
-          <Link to="/timeline">Хронология</Link>
-          <Link to="/compare">Сравнение</Link>
-        </nav>
-      </header>
-
-      <main className="content">
-        <Outlet />
-      </main>
-
       <footer className="site-footer">
         <p>
           Источники: «Память народа» (pamyat-naroda.ru), «Подвиг народа»
