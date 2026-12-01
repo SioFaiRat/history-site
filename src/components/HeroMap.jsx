@@ -2,6 +2,7 @@ import { MapContainer, TileLayer, Marker, Popup, LayersControl, ZoomControl } fr
 import L from 'leaflet';
 import { Link } from 'react-router-dom';
 import { cities } from '../data/cities';
+import { useEffect, useRef } from 'react';
 
 const starIcon = L.divIcon({
   className: 'star-marker',
@@ -12,6 +13,14 @@ const starIcon = L.divIcon({
 });
 
 export default function HeroMap() {
+  сonst mapRef = useRef(null);
+  useEffect(() => {
+    if (mapRef.current) {
+      setTimeout(() => {
+        mapRef.current.invalidateSize();
+      }, 100);
+    }
+  }, []);
   return (
     <div className="map-container">
       <MapContainer
