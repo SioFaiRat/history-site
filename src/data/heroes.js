@@ -164,4 +164,89 @@ export const heroes = [
     birthPlace: 'д. Береза, Смоленская обл.',
     rank: 'младший сержант',
     awardDate: '1945-11-20',
-    branch: 'Сухопутные
+    branch: 'Сухопутные войска',
+    cityId: 'smolensk',
+    biography: 'Вместе с М. А. Кантарией водрузил Знамя Победы над Рейхстагом 1 мая 1945 года.',
+    photoUrl: '/images/geroi/egorov.webp',
+  },
+
+  // --- Мурманск ---
+  {
+    id: 'safonov-boris',
+    name: 'Сафонов Борис Феоктистович',
+    birthPlace: 'с. Синявино, Тульская губ.',
+    rank: 'подполковник, дважды Герой Советского Союза',
+    awardDate: '1941-07-10',
+    branch: 'ВВС',
+    cityId: 'murmansk',
+    biography: 'Лётчик-ас Северного флота, первый дважды Герой Советского Союза в Великой Отечественной войне.',
+    photoUrl: '/images/geroi/safonov.jpg',
+  },
+
+  // --- Керчь ---
+  {
+    id: 'gladkov-ivan',
+    name: 'Гладков Иван Андреевич',
+    birthPlace: 'г. Керчь',
+    rank: 'старший сержант',
+    awardDate: '1944-04-16',
+    branch: 'Сухопутные войска',
+    cityId: 'kerch',
+    biography: 'Участник Керченско-Феодосийского десанта.',
+    photoUrl: '/images/geroi/gladkov.jpg',
+  },
+
+  // --- Киев ---
+  {
+    id: 'kozhedub-ivan',
+    name: 'Кожедуб Иван Никитович',
+    birthPlace: 'с. Ображиевка, Сумская обл.',
+    rank: 'маршал авиации, трижды Герой Советского Союза',
+    awardDate: '1944-02-04',
+    branch: 'ВВС',
+    cityId: 'kiev',
+    biography: 'Самый результативный лётчик-ас союзников, 64 сбитых самолёта противника.',
+    photoUrl: '/images/geroi/kozhedub.jpg',
+  },
+
+  // --- Одесса ---
+  {
+    id: 'lyudnikov-ivan',
+    name: 'Людников Иван Ильич',
+    birthPlace: 'г. Одесса',
+    rank: 'генерал-полковник',
+    awardDate: '1945-04-19',
+    branch: 'Сухопутные войска',
+    cityId: 'odessa',
+    biography: 'Уроженец Одессы, командир стрелкового корпуса.',
+    photoUrl: '/images/geroi/ludnikov.webp',
+  },
+
+  // --- Минск ---
+  {
+    id: 'belsky-iosif',
+    name: 'Бельский Иосиф Александрович',
+    birthPlace: 'д. Лошица (ныне в черте г. Минска)',
+    rank: 'полковник',
+    awardDate: '1944-08-15',
+    branch: 'Партизанское движение',
+    cityId: 'minsk',
+    biography: 'Секретарь Минского подпольного обкома КП(б)Б, командир партизанского соединения Минской и Полесской областей.',
+    source: 'warheroes.ru (id=4449)',
+    photoUrl: '/images/geroi/belskii.webp',
+  },
+  {
+    id: 'tomilovsky-georgy',
+    name: 'Томиловский Георгий Сергеевич',
+    birthPlace: 'г. Минск',
+    rank: 'полковник',
+    awardDate: '1943-10-16',
+    branch: 'Сухопутные войска',
+    cityId: 'minsk',
+    biography: 'Командир 151-го стрелкового полка. Отличился в Курской битве и при форсировании Днепра.',
+    source: 'warheroes.ru (id=8322)',
+    photoUrl: '/images/geroi/tomilowskii.webp',
+  },
+];
+
+export const getHeroesByCity = (cityId) => heroes.filter((h) => h.cityId === cityId);
