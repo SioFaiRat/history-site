@@ -428,6 +428,7 @@ body {
   transition: transform 0.3s ease-in-out;
 }
 
+/* Кнопка фоновой музыки */
 .audio-player {
   position: fixed;
   bottom: 20px;
@@ -443,13 +444,17 @@ body {
   border-radius: 20px;
   cursor: pointer;
   font-size: 14px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s, transform 0.1s;
 }
 
 .audio-button:hover {
   background: #ffd700;
+  transform: scale(1.05);
 }
 
-.site-header.hidden {
-  transform: translateY(-100%);
+.audio-button:active {
+  transform: scale(0.95);
+}slateY(-100%);
 }
