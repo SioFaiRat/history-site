@@ -258,7 +258,6 @@ body {
   top: 70px !important; /* Высота шапки + небольшой отступ */
 }
 
-```css
 :root {
   --red: #7a1a1a;
   --red-dark: #4a0e0e;
@@ -352,7 +351,7 @@ body {
 .commander-role {
   color: var(--red-light);
 }
-```
+
 
 .leaflet-top.leaflet-left {
   top: 70px !important;
