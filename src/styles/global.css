@@ -184,7 +184,7 @@ body {
   border-bottom: 2px solid #d4af37;
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 2000;
 }
 
 .site-header__logo {
@@ -350,11 +350,12 @@ body {
   color: var(--red-light);
 }
 
-/* Контролы Leaflet не должны перекрывать шапку */
-.leaflet-top.leaflet-left {
-  top: 80px !important; /* Ниже шапки */
+/* Контролы Leaflet не должны перекрывать шапку при прокрутке */
+.leaflet-control-container .leaflet-top {
+  top: 70px !important;
 }
 
-.leaflet-top.leaflet-right {
-  top: 80px !important; /* Ниже шапки */
+.leaflet-control-zoom,
+.leaflet-control-layers {
+  z-index: 999 !important; /* Ниже шапки */
 }
