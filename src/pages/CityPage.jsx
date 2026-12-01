@@ -41,6 +41,7 @@ const TABS = [
   { id: 'monuments', label: 'Памятники' },
   { id: 'documents', label: 'Документы' },
   { id: 'facts', label: 'Цифры и факты' },
+  { id: 'commanders', label: 'Ключевые фигуры' },
 ];
 
 function daysBetween(startISO, endISO) {
