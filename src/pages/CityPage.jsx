@@ -138,20 +138,26 @@ export default function CityPage() {
               <div className="hero-grid">
                 {heroes.map((h) => (
                   <article key={h.id} className="hero-card">
-                    <h3>{h.name}</h3>
-                    <p className="hero-rank">{h.rank}</p>
-                    <p className="hero-birth">
-                      Год рождения: {h.birthDate ? h.birthDate.split('-')[0] : 'неизвестно'}
-                    </p>
-                    <p className="hero-bio">{h.biography}</p>
+                    {h.photoUrl && (
+                      <img
+                        src={`${import.meta.env.BASE_URL}${h.photoUrl.replace(/^\//, '')}`}
+                        alt={h.name}
+                        className="hero-photo"
+                        loading="lazy"
+                        />
+                )}
+                <div className="hero-card__body">
+                  <h3>{h.name}</h3>
+                  <p className="hero-rank">{h.rank}</p>
+                  <p className="hero-bio">{h.biography}</p>
+                  {h.source && (
                     <small className="hero-source">Источник: {h.source}</small>
-                  </article>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
-
+                  )}
+                </div>
+              </article>
+            ))}
+        </div>
+            
         {tab === 'monuments' && (
           <div className="monument-grid">
             {monuments.length === 0 ? (
