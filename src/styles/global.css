@@ -458,3 +458,15 @@ body {
   transform: scale(0.95);
 }slateY(-100%);
 }
+
+/* Контейнер карты — фиксированная высота */
+.map-container {
+  height: 500px;
+  width: 100%;
+  position: relative;
+}
+
+.map-container .leaflet-container {
+  height: 100%;
+  width: 100%;
+}
