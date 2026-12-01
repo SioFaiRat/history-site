@@ -252,3 +252,12 @@ body {
   font-weight: bold;
   margin-bottom: 8px;
 }
+
+/* Сдвигаем контролы Leaflet вниз, чтобы они не прятались под шапкой */
+.leaflet-top.leaflet-right {
+  top: 70px !important; /* Высота шапки + небольшой отступ */
+}
+
+.leaflet-top.leaflet-left {
+  top: 70px !important;
+}
