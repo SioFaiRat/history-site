@@ -258,15 +258,13 @@ body {
   top: 70px !important; /* Высота шапки + небольшой отступ */
 }
 
-:root {
-  --red: #7a1a1a;
-  --red-dark: #4a0e0e;
-  --red-light: #a52a2a;
-  --black: #141212;
-  --beige: #efe6d2;
-  --beige-dark: #d9ccb0;
-  --text: #2a2220;
-  --muted: #6e6257;
+:root { 
+  --red: #8b1e2d;
+  --red-dark: #5e1219; 
+  --red-light: #b83245; 
+  --black: #1c1213;
+  --beige: #f3e3cc; 
+  --beige-dark: #e0c7a4; 
 }
 
 body {
