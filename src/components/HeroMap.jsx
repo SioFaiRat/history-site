@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useState } from 'react';
 import {
   MapContainer,
   TileLayer,
@@ -6,6 +6,7 @@ import {
   Popup,
   LayersControl,
   ZoomControl,
+  useMap,
 } from 'react-leaflet';
 import L from 'leaflet';
 import { Link } from 'react-router-dom';
@@ -19,16 +20,19 @@ const starIcon = L.divIcon({
   popupAnchor: [0, -16],
 });
 
-export default function HeroMap() {
-  const mapRef = useRef(null);
-
+// Компонент, который вызывает invalidateSize после монтирования карты
+function MapResizer() {
+  const map = useMap();
   useEffect(() => {
-    if (mapRef.current) {
-      setTimeout(() => {
-        mapRef.current.invalidateSize();
-      }, 100);
-    }
-  }, []);
+    setTimeout(() => {
+      map.invalidateSize();
+    }, 100);
+  }, [map]);
+  return null;
+}
+
+export default function HeroMap() {
+  const [mapInstance, setMapInstance] = useState(null);
 
   return (
     <div className="map-container">
@@ -39,8 +43,10 @@ export default function HeroMap() {
         style={{ height: '100%', width: '100%' }}
         zoomControl={false}
         attributionControl={false}
-        ref={mapRef}
+        whenCreated={setMapInstance}
       >
+        <MapResizer />
+
         <LayersControl position="bottomleft">
           <LayersControl.BaseLayer checked name="Современная карта">
             <TileLayer
