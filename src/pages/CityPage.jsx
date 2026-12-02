@@ -7,6 +7,7 @@ import { getEventsByCity } from '../data/events';
 import { getHeroesByCity } from '../data/heroes';
 import { getCommandersByCity } from '../data/commanders';
 import { fetchHeroesFromWikidata } from '../services/wikidata';
+import { getVideosByCity } from '../data/videos';
 
 const TABS = [
   { id: 'history', label: 'История' },
@@ -15,6 +16,7 @@ const TABS = [
   { id: 'documents', label: 'Документы' },
   { id: 'facts', label: 'Цифры и факты' },
   { id: 'commanders', label: 'Ключевые фигуры' },
+  { id: 'videos', label: 'Видео' },
 ];
 
 function daysBetween(startISO, endISO) {
@@ -81,6 +83,7 @@ export default function CityPage() {
   const events = getEventsByCity(cityId);
   const commanders = getCommandersByCity(cityId);
   const defenseDays = city.defenseDays || daysBetween(city.defenseStart, city.defenseEnd);
+  const videos = getVideosByCity(cityId);
 
   return (
     <div className="city-page">
@@ -252,7 +255,31 @@ export default function CityPage() {
             )}
           </div>
         )}
-      </section>
+
+        {tab === 'videos' && (
+          <div>
+            {videos.length === 0 ? (
+              <p>Видеоматериалы для этого города пока не добавлены.</p>
+            ) : (
+            <div className="video-grid">
+              {videos.map((v) => (
+                <div key={v.id} className="video-card">
+                  <iframe
+                    src={v.embedUrl}
+                    title={v.title}
+                    frameBorder="0"
+                    allowFullScreen
+                    style={{ width: '100%', aspectRatio: '16/9' }}
+                  ></iframe>
+                  <h3>{v.title}</h3>
+                  <small>Источник: {v.source}</small>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </section>
 
       <footer className="city-footer">
         <Link to="/" className="back-link">← К карте всех городов</Link>
