@@ -456,7 +456,10 @@ body {
 
 .audio-button:active {
   transform: scale(0.95);
-}slateY(-100%);
+}
+
+.site-header.hidden {
+  transform: translateY(-100%);
 }
 
 /* Контейнер карты — фиксированная высота */
