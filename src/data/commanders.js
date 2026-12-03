@@ -58,7 +58,7 @@ export const commanders = [
     role: 'Поэтесса, писательница',
     cityId: 'leningrad',
     biography: 'Стала голосом блокадного города; её выступления по радио поддерживали дух ленинградцев в самые тяжёлые дни блокады.',
-    photoUrl: '/images/figures/bergolc.jpg'
+    photoUrl: '/images/figures/bergolc.webp'
   },
   {
     id: 'shostakovich-leningrad',
@@ -92,7 +92,7 @@ export const commanders = [
     role: 'Старший лейтенант, снайпер 62-й армии',
     cityId: 'volgograd',
     biography: 'Легендарный снайпер, уничтоживший в уличных боях Сталинграда 225 солдат и офицеров противника. Герой Советского Союза.',
-    photoUrl: '/images/figures/zaycev.jpg'
+    photoUrl: '/images/figures/zaicev.jpg'
   },
   {
     id: 'pavlov-volgograd',
