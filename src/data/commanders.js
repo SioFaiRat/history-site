@@ -6,7 +6,7 @@ export const commanders = [
     role: 'Майор, командир 44-го стрелкового полка',
     cityId: 'brest',
     biography: 'Руководил обороной Восточного форта Брестской крепости. Был взят в плен на 32-й день обороны тяжелораненым и истощённым. Герой Советского Союза (1957).',
-    photoUrl: '/images/commanders/gavrilov.jpg'
+    photoUrl: '/images/figures/gavrilov.jpg'
   },
   {
     id: 'kizhevatov-brest',
