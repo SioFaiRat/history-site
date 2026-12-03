@@ -88,7 +88,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .city-card {
-  background: #f8f3e8;
+  background: #2b1d1d;
   border: 1px solid var(--beige-dark);
   border-top: 3px solid var(--red);
   border-radius: 8px;
@@ -107,7 +107,7 @@ h1, h2, h3, h4, h5, h6 {
   max-width: 900px;
   margin: 0 auto;
   padding: 20px;
-  background: #f8f3e8;
+  background: #2b1d1d;
   min-height: 100vh;
 }
 
