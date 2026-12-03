@@ -644,3 +644,27 @@ body {
     height: 200px;
   }
 }
+/* Карточка героя — светлый текст */
+.hero-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  color: #e8e6e3; /* Светлый текст по умолчанию для всей карточки */
+}
+
+.hero-card h3 {
+  color: #d4af37; /* Золотой для имени */
+}
+
+.hero-rank {
+  color: #c0c0c0; /* Светло-серый для звания */
+}
+
+.hero-bio {
+  color: #e8e6e3; /* Светлый для биографии */
+}
+
+.hero-source {
+  color: #a0a0a0; /* Средне-серый для источника */
+}
