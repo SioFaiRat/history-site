@@ -15,14 +15,26 @@ export default function AudioPlayer() {
 
   useEffect(() => {
     if (audioRef.current) {
-      if (isPlaying) audioRef.current.play();
-      else audioRef.current.pause();
+      if (isPlaying) {
+        audioRef.current.play().catch(err => {
+          console.error('Ошибка воспроизведения:', err);
+          setIsPlaying(false);
+        });
+      } else {
+        audioRef.current.pause();
+      }
     }
   }, [isPlaying, currentTrack]);
 
-  const playTrack = (track) => {
-    setCurrentTrack(track);
-    setIsPlaying(true);
+  const toggleTrack = (trackTitle) => {
+    if (currentTrack === trackTitle) {
+      // Если кликнули на уже играющий трек — пауза/воспроизведение
+      setIsPlaying(!isPlaying);
+    } else {
+      // Если кликнули на другой трек — переключить
+      setCurrentTrack(trackTitle);
+      setIsPlaying(true);
+    }
   };
 
   return (
@@ -40,7 +52,7 @@ export default function AudioPlayer() {
           <ul>
             {playlist.map((song) => (
               <li key={song.title} className={`track ${currentTrack === song.title ? 'active' : ''}`}>
-                <button onClick={() => playTrack(song.title)}>
+                <button onClick={() => toggleTrack(song.title)}>
                   {currentTrack === song.title && isPlaying ? '⏸' : '▶'} {song.title}
                 </button>
               </li>
