@@ -6,13 +6,41 @@
 }
 
 /* Основные шрифты */
+/* Фон сайта с размытием */
 body {
   font-family: 'PT Serif', serif;
   color: #e8e6e3;
-  background: #2a2520;
+  background: #1a1a1a;
   line-height: 1.6;
+  position: relative;
+  min-height: 100vh;
 }
 
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/images.jpeg');
+  background-size: cover;
+  background-position: center 20%; /* Сдвиг вверх, чтобы флаг был виден */
+  background-repeat: no-repeat;
+  filter: blur(4px) brightness(0.45);
+  z-index: -2;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 20, 20, 0.55);
+  z-index: -1;
+}
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Oswald', sans-serif;
   font-weight: 600;
