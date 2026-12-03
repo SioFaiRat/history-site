@@ -6,7 +6,7 @@ export default function AudioPlayer() {
   const playlist = [
     {
       title: 'Катюша',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-60958526&id=456287878',
+      embedUrl: 'https://vk.ru/audio17041898_456240901_eb45d44d391df7b89b',
     },
     {
       title: 'Смуглянка',
