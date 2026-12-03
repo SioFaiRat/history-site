@@ -69,6 +69,13 @@ export const monuments = [
       'Комплекс памяти Великой Отечественной войны (открыт 9 мая 1995 г.): Обелиск Победы (141,8 м — высота по годам войны), храм Георгия Победоносца, музей.',
     photoUrl: '/images/monuments/moscva.jpg',
   },
+  {
+    id: 'kurgan-slavy-moscow',
+    name: 'Памятник маршалу Г.К.Жукову',
+    cityId: 'moscow',
+    coordinates: [55.7222, 37.5086],
+    photoUrl: '/images/monuments/moscow2.jpg',
+  },
 
   // Смоленск
   {
