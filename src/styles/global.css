@@ -564,10 +564,30 @@ body {
 }
 
 .audio-playlist li {
-  margin-bottom: 10px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  margin-bottom: 6px;
+}
+
+.audio-playlist li button {
+  width: 100%;
+  background: #2a2a2a;
+  color: #e8e6e3;
+  border: 1px solid #444;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+}
+
+.audio-playlist li button:hover {
+  background: #3a3a3a;
+  border-color: #d4af37;
+}
+
+.audio-playlist li.active button {
+  background: #d4af37;
+  color: #1a1a1a;
+  font-weight: bold;
 }
 
 .audio-playlist li span {
