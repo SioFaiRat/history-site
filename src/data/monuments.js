@@ -14,6 +14,15 @@ export const monuments = [
       'Главный мемориал Сталинградской битвы. Скульптура «Родина-мать зовёт!» (1967, В. Вучетич) — 85 м с мечом. Объект ЮНЕСКО-номинации, символ Победы.',
     photoUrl: '/images/monuments/stalingrad.jpg',
   },
+   {
+    id: 'mamayev-kurgan',
+    name: 'Памятник сталинградским чекистам',
+    cityId: 'volgograd',
+    coordinates: [48.7415, 44.5386],
+    description:
+      '...',
+    photoUrl: '/images/monuments/stalingrad2.webp',
+  },
 
   // Брест
   {
@@ -24,6 +33,15 @@ export const monuments = [
     description:
       'Открыт в 1971 году на месте руин цитадели. Монумент «Жажда» (штык-колодец 100 т), обелиск «Штык-молния» высотой 100 метров.',
     photoUrl: '/images/monuments/brestskayakrepost.jpeg',
+  },
+  {
+    id: 'brest-fortress',
+    name: 'Музей обороны Брестской крепости',
+    cityId: 'brest',
+    coordinates: [52.0600, 23.6836],
+    description:
+      '...',
+    photoUrl: '/images/monuments/brest.jpg',
   },
 
   // Ленинград
@@ -36,6 +54,15 @@ export const monuments = [
       'Место захоронения более 500 тысяч ленинградцев, погибших в блокаду, и воинов Невской заставы. Мемориальный ансамбль (1960) со статуей Матери-Родины.',
     photoUrl: '/images/monuments/leningrad.jpg',
   },
+  {
+    id: 'piskaryovskoye',
+    name: 'Обелиск «Городу-герою Ленинграду»',
+    cityId: 'leningrad',
+    coordinates: [59.9994, 30.3725],
+    description:
+      '...',
+    photoUrl: '/images/monuments/leningrad2.webp',
+  },
 
   // Севастополь
   {
@@ -46,6 +73,15 @@ export const monuments = [
     description:
       'Место самых ожесточённых боёв 1942 и 1944 годов. Панорама «Штурм Сапун-горы 7 мая 1944 года», Обелиск Славы, экспозиция под открытым небом.',
     photoUrl: '/images/monuments/sevastopol.jpg',
+  },
+  {
+    id: 'sapyun',
+    name: 'Обелиск «Штык-парус»',
+    cityId: 'sevastopol',
+    coordinates: [44.5540, 33.6340],
+    description:
+      '...',
+    photoUrl: '/images/monuments/sevastopol2.webp',
   },
 
   // Минск
@@ -58,6 +94,15 @@ export const monuments = [
       'Мемориал жертвам Минского гетто — одного из крупнейших лагерей уничтожения на оккупированной территории СССР.',
     photoUrl: '/images/monuments/minsk.webp',
   },
+  {
+    id: 'krepost-minsk',
+    name: 'Мемориальный комплекс «Масюковщина»',
+    cityId: 'minsk',
+    coordinates: [53.8980, 27.5640],
+    description:
+      '...',
+    photoUrl: '/images/monuments/minsk2.webp',
+  },
 
   // Москва
   {
@@ -67,13 +112,15 @@ export const monuments = [
     coordinates: [55.7222, 37.5086],
     description:
       'Комплекс памяти Великой Отечественной войны (открыт 9 мая 1995 г.): Обелиск Победы (141,8 м — высота по годам войны), храм Георгия Победоносца, музей.',
-    photoUrl: '/images/monuments/moscva.jpg',
+    photoUrl: '/images/monuments/moscva2.jpg',
   },
   {
     id: 'kurgan-slavy-moscow',
     name: 'Памятник маршалу Г.К.Жукову',
     cityId: 'moscow',
     coordinates: [55.7222, 37.5086],
+    description:
+      '...',
     photoUrl: '/images/monuments/moscow2.webp',
   },
 
@@ -130,6 +177,14 @@ export const monuments = [
     description: 'Мемориал в честь туляков, оборонявших город в 1941 году. Открыт в 1968 году.',
     photoUrl: '/images/monuments/tula.jpg',
   },
+   {
+    id: 'tula-monument-defenders',
+    name: 'Мемориал «Защитникам неба Отечества»',
+    cityId: 'tula',
+    coordinates: [54.1961, 37.6182],
+    description: '...',
+    photoUrl: '/images/monuments/tula2.webp',
+  },
 
   // Керчь
   {
@@ -139,6 +194,14 @@ export const monuments = [
     coordinates: [45.3562, 36.4674],
     description: 'Мемориал в честь защитников Аджимушкайских каменоломен, державших оборону с мая по октябрь 1942 года.',
     photoUrl: '/images/monuments/kerch.jpg',
+  },
+  {
+    id: 'kerch-adjimushkay',
+    name: 'Обелиск Славы',
+    cityId: 'kerch',
+    coordinates: [45.3562, 36.4674],
+    description: '...',
+    photoUrl: '/images/monuments/kerch2.webp',
   },
 
   // Одесса
