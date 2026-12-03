@@ -112,7 +112,7 @@ export const monuments = [
     coordinates: [55.7222, 37.5086],
     description:
       'Комплекс памяти Великой Отечественной войны (открыт 9 мая 1995 г.): Обелиск Победы (141,8 м — высота по годам войны), храм Георгия Победоносца, музей.',
-    photoUrl: '/images/monuments/moscva2.jpg',
+    photoUrl: '/images/monuments/moscva2jpg.jpg',
   },
   {
     id: 'kurgan-slavy-moscow',
