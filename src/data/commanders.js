@@ -14,7 +14,7 @@ export const commanders = [
     role: 'Лейтенант, начальник 9-й пограничной заставы',
     cityId: 'brest',
     biography: 'Один из руководителей обороны Тереспольских ворот Брестской крепости. Погиб в бою. Герой Советского Союза (посмертно, 1957).',
-    photoUrl: '/images/comanders/kizhevatov.jpg'
+    photoUrl: '/images/figures/kizevatov.webp'
   },
   {
     id: 'fomin-brest',
@@ -22,7 +22,7 @@ export const commanders = [
     role: 'Полковой комиссар',
     cityId: 'brest',
     biography: 'Возглавлял оборону Холмских ворот Брестской крепости. Расстрелян немцами 30 июня 1941 года.',
-    photoUrl: '/images/commanders/fomin.jpg'
+    photoUrl: '/images/figures/fomin.webp'
   },
 
   // Москва
@@ -32,7 +32,7 @@ export const commanders = [
     role: 'Генерал-майор, командир 316-й стрелковой дивизии',
     cityId: 'moscow',
     biography: 'Бойцы его дивизии остановили немецкие танки на Волоколамском направлении. Погиб 18 ноября 1941 года. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/panfilov.jpg'
+    photoUrl: '/images/figures/panfilov.webp'
   },
   {
     id: 'talalikhin-moscow',
@@ -40,7 +40,7 @@ export const commanders = [
     role: 'Военный лётчик, лейтенант',
     cityId: 'moscow',
     biography: 'Одним из первых в ВОВ совершил ночной воздушный таран в небе под Москвой (7 августа 1941 года). Герой Советского Союза.',
-    photoUrl: '/images/commanders/talalikhin.jpg'
+    photoUrl: '/images/figures/talahin.jpg'
   },
   {
     id: 'kosmodemyanskaya-moscow',
@@ -48,7 +48,7 @@ export const commanders = [
     role: 'Красноармеец диверсионно-разведывательной группы',
     cityId: 'moscow',
     biography: 'Первая женщина, удостоенная звания Героя Советского Союза во время войны (посмертно, 1942). Казнена немцами 29 ноября 1941 года.',
-    photoUrl: '/images/commanders/kosmodemyanskaya.jpg'
+    photoUrl: '/images/figures/kosmodemyianskaya.jpg'
   },
 
   // Ленинград
@@ -58,7 +58,7 @@ export const commanders = [
     role: 'Поэтесса, писательница',
     cityId: 'leningrad',
     biography: 'Стала голосом блокадного города; её выступления по радио поддерживали дух ленинградцев в самые тяжёлые дни блокады.',
-    photoUrl: '/images/commanders/berggolts.jpg'
+    photoUrl: '/images/figures/bergolc.jpg'
   },
   {
     id: 'shostakovich-leningrad',
@@ -66,7 +66,7 @@ export const commanders = [
     role: 'Композитор',
     cityId: 'leningrad',
     biography: 'Написал в осаждённом городе знаменитую Седьмую («Ленинградскую») симфонию, ставшую символом сопротивления.',
-    photoUrl: '/images/commanders/shostakovich.jpg'
+    photoUrl: '/images/figures/shostakovichjpg.jpg'
   },
   {
     id: 'marinesko-leningrad',
@@ -74,7 +74,7 @@ export const commanders = [
     role: 'Командир подводной лодки С-13, капитан 3-го ранга',
     cityId: 'leningrad',
     biography: 'Совершил «атаку века» — потопил германский лайнер «Вильгельм Густлофф». Герой Советского Союза (посмертно, 1990).',
-    photoUrl: '/images/commanders/marinesko.jpg'
+    photoUrl: '/images/figures/marinesko.jpg'
   },
     {
     id: 'shteinberg-leningrad',
@@ -82,7 +82,7 @@ export const commanders = [
     role: 'Инженер-контр-адмирал, начальник Военно-морской академии',
     cityId: 'leningrad',
     biography: 'В 1941-1942 годах — начальник Военно-морской академии имени К. Е. Ворошилова. Руководил научно-исследовательской работой, провёл передислокацию академии из Астрахани в Самарканд. Награждён орденами Ленина, Красного Знамени, Отечественной войны II степени, медалью «За оборону Ленинграда».',
-    photoUrl: '/images/commanders/shteinberg.jpg'
+    photoUrl: '/images/figures/shteinberg.webp'
   },
 
   // Сталинград/Волгоград
@@ -92,7 +92,7 @@ export const commanders = [
     role: 'Старший лейтенант, снайпер 62-й армии',
     cityId: 'volgograd',
     biography: 'Легендарный снайпер, уничтоживший в уличных боях Сталинграда 225 солдат и офицеров противника. Герой Советского Союза.',
-    photoUrl: '/images/commanders/zaytsev.jpg'
+    photoUrl: '/images/figures/zaycev.jpg'
   },
   {
     id: 'pavlov-volgograd',
@@ -100,7 +100,7 @@ export const commanders = [
     role: 'Сержант',
     cityId: 'volgograd',
     biography: 'Возглавил группу бойцов, которая 58 дней удерживала стратегически важный четырёхэтажный жилой дом в центре Сталинграда («Дом Павлова»). Герой Советского Союза.',
-    photoUrl: '/images/commanders/pavlov.jpg'
+    photoUrl: '/images/figures/pavlov.jpg'
   },
   {
     id: 'chuykov-volgograd',
@@ -108,7 +108,7 @@ export const commanders = [
     role: 'Генерал-лейтенант, командующий 62-й армией',
     cityId: 'volgograd',
     biography: 'Выстоял в самых тяжёлых уличных боях на берегу Волги. Позже — маршал Советского Союза, дважды Герой Советского Союза.',
-    photoUrl: '/images/commanders/chuykov.jpg'
+    photoUrl: '/images/figures/chuikov.webp'
   },
 
   // Севастополь
@@ -118,7 +118,7 @@ export const commanders = [
     role: 'Старший лейтенант, снайпер',
     cityId: 'sevastopol',
     biography: 'Самая результативная женщина-снайпер в мировой истории — 309 подтверждённых уничтоженных солдат и офицеров противника. Герой Советского Союза.',
-    photoUrl: '/images/commanders/pavlichenko.jpg'
+    photoUrl: '/images/figures/pavlichenko.jpg'
   },
   {
     id: 'filchenkov-sevastopol',
@@ -126,7 +126,7 @@ export const commanders = [
     role: 'Политрук, краснофлотец',
     cityId: 'sevastopol',
     biography: 'Руководитель группы из пяти морских пехотинцев, которые ценой своих жизней остановили прорыв немецких танков у села Дуванкой. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/filchenkov.jpg'
+    photoUrl: '/images/figures/filchenkovjpg.jpg'
   },
   {
     id: 'oktyabrsky-sevastopol',
@@ -134,7 +134,7 @@ export const commanders = [
     role: 'Вице-адмирал, командующий Черноморским флотом',
     cityId: 'sevastopol',
     biography: 'Командующий Черноморским флотом и Севастопольским оборонительным районом в годы войны. Дважды Герой Советского Союза.',
-    photoUrl: '/images/commanders/oktyabrsky.jpg'
+    photoUrl: '/images/figures/oktyiabrskyi.webp'
   },
 
   // Одесса
@@ -144,7 +144,7 @@ export const commanders = [
     role: 'Майор, командир стрелкового батальона',
     cityId: 'odessa',
     biography: 'Отличился при отражении первых штурмов Одессы. Герой Советского Союза.',
-    photoUrl: '/images/commanders/breus.jpg'
+    photoUrl: '/images/figures/breus.webp'
   },
   {
     id: 'onilova-odessa',
@@ -152,7 +152,7 @@ export const commanders = [
     role: 'Старший сержант, командир пулемётного расчёта',
     cityId: 'odessa',
     biography: 'Командир пулемётного расчёта 25-й Чапаевской дивизии. Героически сражалась при обороне Одессы, позже погибла под Севастополем. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/onilova.jpg'
+    photoUrl: '/images/figures/onilova.jpg'
   },
 
   // Киев
@@ -162,7 +162,7 @@ export const commanders = [
     role: 'Генерал-полковник, командующий Юго-Западным фронтом',
     cityId: 'kiev',
     biography: 'Руководил обороной Киева. Погиб при выходе из окружения 20 сентября 1941 года. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/kirponos.jpg'
+    photoUrl: '/images/figures/kirponos.jpg'
   },
   {
     id: 'rudnev-kiev',
@@ -170,7 +170,7 @@ export const commanders = [
     role: 'Комиссар партизанского соединения',
     cityId: 'kiev',
     biography: 'Комиссар знаменитого партизанского соединения Сидора Ковпака, действовавшего на территории Украины. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/rudnev.jpg'
+    photoUrl: '/images/figures/rudnev.webp'
   },
 
   // Керчь
@@ -180,7 +180,7 @@ export const commanders = [
     role: 'Юный пионер-герой, партизан',
     cityId: 'kerch',
     biography: 'Участник партизанского отряда, базировавшегося в Старокарантинских каменоломнях. Погиб при разминировании подходов к каменоломням. Пионер-герой.',
-    photoUrl: '/images/commanders/dubinin.jpg'
+    photoUrl: '/images/figures/dubinin.jpg'
   },
   {
     id: 'petrova-kerch',
@@ -188,7 +188,7 @@ export const commanders = [
     role: 'Главстаршина, санинструктор батальона морской пехоты',
     cityId: 'kerch',
     biography: 'Вынесла с поля боя десятки раненых во время Керченско-Эльтигенской десантной операции.',
-    photoUrl: '/images/commanders/petrova.jpg'
+    photoUrl: '/images/figures/petrova.jpg'
   },
 
   // Новороссийск
@@ -198,7 +198,7 @@ export const commanders = [
     role: 'Майор, командир десантного отряда морской пехоты',
     cityId: 'novorossiysk',
     biography: 'Командир десантного отряда, захватившего плацдарм на западном берегу Цемесской бухты («Малая земля»). Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/kunikov.jpg'
+    photoUrl: '/images/figures/kunikov.jpg'
   },
   {
     id: 'sipyagin-novorossiysk',
@@ -206,7 +206,7 @@ export const commanders = [
     role: 'Капитан 3-го ранга, командир дивизиона сторожевых катеров',
     cityId: 'novorossiysk',
     biography: 'Обеспечивал высадку и снабжение десанта на «Малой земле».',
-    photoUrl: '/images/commanders/sipyagin.jpg'
+    photoUrl: '/images/figures/sipyagin.jpg'
   },
 
   // Минск
@@ -216,7 +216,7 @@ export const commanders = [
     role: 'Военный лётчик, капитан',
     cityId: 'minsk',
     biography: 'Направил свой подбитый и горящий бомбардировщик на механизированную колонну врага в первые дни войны под Минском. Герой Советского Союза (посмертно).',
-    photoUrl: '/images/commanders/gastello.jpg'
+    photoUrl: '/images/figures/gastelo.jpg'
   },
   {
     id: 'mazanik-minsk',
@@ -224,7 +224,7 @@ export const commanders = [
     role: 'Советская разведчица-подпольщица',
     cityId: 'minsk',
     biography: 'Уничтожила генерального комиссара оккупированной Белоруссии Вильгельма Кубе. Герой Советского Союза.',
-    photoUrl: '/images/commanders/mazanik.jpg'
+    photoUrl: '/images/figures/mazanik.webp'
   },
 
   // Тула
@@ -234,7 +234,7 @@ export const commanders = [
     role: 'Первый секретарь Тульского обкома партии',
     cityId: 'tula',
     biography: 'Председатель городского комитета обороны, организовавший мобилизацию населения и защиту города.',
-    photoUrl: '/images/commanders/zhavoronkov.jpg'
+    photoUrl: '/images/figures/zhavoronkov.webp'
   },
   {
     id: 'ageev-tula',
@@ -242,7 +242,7 @@ export const commanders = [
     role: 'Комиссар Тульского рабочего полка',
     cityId: 'tula',
     biography: 'Полк, сформированный из ополченцев, остановил танковую армию Гудериана на подступах к Туле.',
-    photoUrl: '/images/commanders/ageev.jpg'
+    photoUrl: '/images/figures/ageev.jpg'
   },
 
   // Мурманск
@@ -252,7 +252,7 @@ export const commanders = [
     role: 'Лётчик-истребитель Северного флота, подполковник',
     cityId: 'murmansk',
     biography: 'Дважды Герой Советского Союза, сбивший в небе Заполярья более 20 вражеских самолётов лично и в группе. Погиб в воздушном бою 30 июня 1942 года.',
-    photoUrl: '/images/commanders/safonov.jpg'
+    photoUrl: '/images/figures/saphonov.jpg'
   },
   {
     id: 'bredov-murmansk',
@@ -260,7 +260,7 @@ export const commanders = [
     role: 'Сержант, командир пулемётного отделения',
     cityId: 'murmansk',
     biography: 'В октябре 1944 года, оставшись без патронов в окружении, подорвал себя вместе с пулемётом и окружившими его врагами.',
-    photoUrl: '/images/commanders/bredov.jpg'
+    photoUrl: '/images/figures/bredov.jpg'
   },
 
   // Смоленск
@@ -270,7 +270,7 @@ export const commanders = [
     role: 'Младший сержант, разведчик',
     cityId: 'smolensk',
     biography: 'Уроженец Смоленской области, водрузивший Знамя Победы над Рейхстагом в мае 1945 года. Герой Советского Союза.',
-    photoUrl: '/images/commanders/egorov.jpg'
+    photoUrl: '/images/figures/yegorov.jpg'
   },
   {
     id: 'flerov-smolensk',
@@ -278,7 +278,7 @@ export const commanders = [
     role: 'Капитан, командир батареи реактивной артиллерии',
     cityId: 'smolensk',
     biography: 'Командир первой в Красной армии экспериментальной батареи реактивной артиллерии («Катюш»), впервые применившей это оружие в боях на Смоленщине.',
-    photoUrl: '/images/commanders/flerov.jpg'
+    photoUrl: '/images/figures/flerov.jpg'
   }
   
 ];
