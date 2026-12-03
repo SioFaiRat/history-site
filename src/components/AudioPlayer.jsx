@@ -1,11 +1,10 @@
 import { useState, useRef, useEffect } from 'react';
 
 const playlist = [
-  { title: 'Катюша', file: '/audio/katyusha.mp3' },
-  { title: 'Смуглянка', file: '/audio/smuglyanka.mp3' },
-  { title: 'В землянке', file: '/audio/v-zemlyanke.mp3' },
-  { title: 'Тёмная ночь', file: '/audio/tyomnaya-noch.mp3' },
-  { title: 'Священная война', file: '/audio/svyaschennaya-voyna.mp3' },
+  { title: 'Катюша', file: '/audio/pesni_voennyh_let_-_katyusha.mp3' },
+  { title: 'Смуглянка', file: '/audio/pesni_voennyh_let_-_smuglyanka_www.hotplayer.ru_.mp3' },
+  { title: 'В землянке', file: '/audio/pesnya_-_v_zemlyanke.mp3' },
+  { title: 'Священная война', file: '/audio/3._svyashchennaya_voyna_.mp3' },
 ];
 
 export default function AudioPlayer() {
