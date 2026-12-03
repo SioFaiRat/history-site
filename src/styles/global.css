@@ -5,7 +5,6 @@
   padding: 0;
 }
 
-/* Переменные темы */
 :root {
   --red: #8b1e2d;
   --red-dark: #5e1219;
@@ -13,14 +12,13 @@
   --black: #1c1213;
   --beige: #f3e3cc;
   --beige-dark: #e0c7a4;
-  --text: #2b1d1d;
+  --text: #f3e3cc; /* Добавила — светло-бежевый для основного текста */
 }
 
-/* Фон сайта с размытием */
 body {
-  font-family: 'PT Serif', serif;
-  color: var(--text);
   background-color: var(--beige);
+  color: var(--text); /* Теперь текст светло-бежевый, читается на тёмном фоне */
+  font-family: 'PT Serif', serif;
   line-height: 1.6;
   position: relative;
   min-height: 100vh;
