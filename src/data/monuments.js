@@ -74,7 +74,7 @@ export const monuments = [
     name: 'Памятник маршалу Г.К.Жукову',
     cityId: 'moscow',
     coordinates: [55.7222, 37.5086],
-    photoUrl: '/images/monuments/moscow2.jpg',
+    photoUrl: '/images/monuments/moscow2.webp',
   },
 
   // Смоленск
