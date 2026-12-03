@@ -41,11 +41,19 @@ export default function Layout() {
       </main>
 
       <footer className="site-footer">
-        <p>
+        <p className="footer-authors">
+          Авторы: Толкачева С.А., Кику К.С., Двойничкова Д.А.
+        </p>
+        <p className="footer-supervisor">
+          Научный руководитель: Мамцев Г.Э.
+        </p>
+        <p className="footer-sources">
           Источники: «Память народа» (pamyat-naroda.ru), «Подвиг народа»
           (podvignaroda.ru), ОБД «Мемориал» (obd-memorial.ru), Росархив.
         </p>
-        <p>Учебный проект о 13 городах-героях Великой Отечественной войны.</p>
+        <p className="footer-description">
+          Учебный проект о 13 городах-героях Великой Отечественной войны.
+        </p>
       </footer>
     </div>
   );
