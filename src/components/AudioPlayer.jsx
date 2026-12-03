@@ -6,7 +6,7 @@ export default function AudioPlayer() {
   const playlist = [
     {
       title: 'Катюша',
-      embedUrl: 'https://vk.ru/audio17041898_456240901_eb45d44d391df7b89b',
+      embedUrl: 'https://vk.com/video_ext.php?oid=-60958526&id=456287878',
     },
     {
       title: 'Смуглянка',
@@ -41,14 +41,16 @@ export default function AudioPlayer() {
           <ul>
             {playlist.map((song) => (
               <li key={song.title}>
-                <iframe
-                  src={song.embedUrl}
-                  title={song.title}
-                  frameBorder="0"
-                  allow="autoplay; encrypted-media"
-                  allowFullScreen
-                  className="audio-iframe"
-                ></iframe>
+                <div className="audio-iframe-wrap">
+                  <iframe
+                    src={song.embedUrl}
+                    title={song.title}
+                    frameBorder="0"
+                    allow="autoplay; encrypted-media"
+                    allowFullScreen
+                    className="audio-iframe"
+                  ></iframe>
+                </div>
                 <span>{song.title}</span>
               </li>
             ))}
