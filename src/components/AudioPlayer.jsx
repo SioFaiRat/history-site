@@ -1,30 +1,30 @@
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
+
+const playlist = [
+  { title: 'Катюша', file: '/audio/katyusha.mp3' },
+  { title: 'Смуглянка', file: '/audio/smuglyanka.mp3' },
+  { title: 'В землянке', file: '/audio/v-zemlyanke.mp3' },
+  { title: 'Тёмная ночь', file: '/audio/tyomnaya-noch.mp3' },
+  { title: 'Священная война', file: '/audio/svyaschennaya-voyna.mp3' },
+];
 
 export default function AudioPlayer() {
   const [isOpen, setIsOpen] = useState(false);
+  const [currentTrack, setCurrentTrack] = useState(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const audioRef = useRef(null);
 
-  const playlist = [
-    {
-      title: 'Катюша',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-60958526&id=456287878',
-    },
-    {
-      title: 'Смуглянка',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-286577&id=456240150',
-    },
-    {
-      title: 'В землянке',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-60958526&id=456289804',
-    },
-    {
-      title: 'Тёмная ночь',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-35758136&id=171071592',
-    },
-    {
-      title: 'Священная война',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-60958526&id=456283234',
-    },
-  ];
+  useEffect(() => {
+    if (audioRef.current) {
+      if (isPlaying) audioRef.current.play();
+      else audioRef.current.pause();
+    }
+  }, [isPlaying, currentTrack]);
+
+  const playTrack = (track) => {
+    setCurrentTrack(track);
+    setIsPlaying(true);
+  };
 
   return (
     <div className="audio-player">
@@ -32,7 +32,7 @@ export default function AudioPlayer() {
         className="audio-button"
         onClick={() => setIsOpen(!isOpen)}
       >
-        {isOpen ? '✕ Закрыть плеер' : '♪ Музыка военных лет'}
+        {isOpen ? '✕ Закрыть' : '♪ Музыка военных лет'}
       </button>
 
       {isOpen && (
@@ -40,21 +40,20 @@ export default function AudioPlayer() {
           <h4>Песни военных лет</h4>
           <ul>
             {playlist.map((song) => (
-              <li key={song.title}>
-                <div className="audio-iframe-wrap">
-                  <iframe
-                    src={song.embedUrl}
-                    title={song.title}
-                    frameBorder="0"
-                    allow="autoplay; encrypted-media"
-                    allowFullScreen
-                    className="audio-iframe"
-                  ></iframe>
-                </div>
-                <span>{song.title}</span>
+              <li key={song.title} className={`track ${currentTrack === song.title ? 'active' : ''}`}>
+                <button onClick={() => playTrack(song.title)}>
+                  {currentTrack === song.title && isPlaying ? '⏸' : '▶'} {song.title}
+                </button>
               </li>
             ))}
           </ul>
+          {currentTrack && (
+            <audio
+              ref={audioRef}
+              src={`${import.meta.env.BASE_URL}${playlist.find(t => t.title === currentTrack).file.replace(/^\//, '')}`}
+              onEnded={() => setIsPlaying(false)}
+            />
+          )}
         </div>
       )}
     </div>
