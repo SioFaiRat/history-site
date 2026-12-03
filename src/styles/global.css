@@ -13,7 +13,7 @@
   --black: #1c1213;
   --beige: #f3e3cc;
   --beige-dark: #e0c7a4;
-  --text: #f3e3cc;
+  --text: #2b1d1d;
 }
 
 /* Фон сайта с размытием */
@@ -111,25 +111,12 @@ h1, h2, h3, h4, h5, h6 {
   padding: 20px;
   background: #f8f3e8;
   min-height: 100vh;
-  color: #2b1d1d;
 }
 
 .city-header {
   margin-bottom: 20px;
-  border-bottom: 2px solid var(--red);
+  border-bottom: 2px solid #eee;
   padding-bottom: 10px;
-}
-
-.city-header h1 {
-  color: #2b1d1d;
-}
-
-.city-header .modern-name {
-  color: #2b1d1d;
-  font-family: 'PT Serif', serif;
-  text-transform: none;
-  letter-spacing: 0;
-  font-weight: 400;
 }
 
 .back-link {
@@ -158,8 +145,6 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
   font-size: 16px;
   border-bottom: 3px solid transparent;
-  color: #2b1d1d;
-  font-family: 'PT Serif', serif;
 }
 
 .tab.active {
@@ -180,6 +165,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 16px;
 }
 
+/* Карточка героя */
 .hero-card {
   display: flex;
   flex-direction: column;
@@ -190,6 +176,7 @@ h1, h2, h3, h4, h5, h6 {
   color: #e8e6e3;
 }
 
+/* Фото героя */
 .hero-photo {
   width: 100%;
   height: 320px;
@@ -199,6 +186,7 @@ h1, h2, h3, h4, h5, h6 {
   display: block;
 }
 
+/* Текст под фото */
 .hero-card__body {
   padding: 14px 16px 16px;
 }
@@ -236,6 +224,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 16px;
 }
 
+/* Карточка памятника */
 .monument-card {
   background: #1a1a1a;
   border: 1px solid #333;
@@ -245,9 +234,10 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
 }
 
+/* Фото памятника */
 .monument-photo {
   width: 100%;
-  height: 260px;
+  height: 220px;
   object-fit: cover;
   object-position: center;
   background: #2a2a2a;
@@ -466,7 +456,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: bold;
 }
 
-/* Кнопка музыки */
+/* Кнопки */
 .audio-button {
   background: #d4af37;
   color: #1a1a1a;
