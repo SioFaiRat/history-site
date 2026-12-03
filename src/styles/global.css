@@ -576,8 +576,19 @@ body {
   margin-top: 4px;
 }
 
-.audio-iframe {
+.audio-iframe-wrap {
   width: 100%;
-  height: 80px;
+  height: 60px; /* Высота видимой части — только плеер, без рекомендаций */
+  overflow: hidden;
   border-radius: 4px;
+  position: relative;
+}
+
+.audio-iframe {
+  position: absolute;
+  top: -40px; /* Сдвигаем iframe вверх, чтобы рекомендации ушли за границу */
+  left: 0;
+  width: 100%;
+  height: 120px; /* Реальная высота iframe больше видимой */
+  border: none;
 }
