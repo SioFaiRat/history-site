@@ -177,9 +177,9 @@ h1, h2, h3, h4, h5, h6 {
 /* Фото героя */
 .hero-photo {
   width: 100%;
-  height: 240px;
+  height: 320px;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 25%;
   background: #2a2a2a;
   display: block;
 }
@@ -277,9 +277,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .commander-card img {
   width: 100%;
-  height: 220px;
+  height: 320px;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 25%;
   border-radius: 8px;
   margin-bottom: 12px;
 }
