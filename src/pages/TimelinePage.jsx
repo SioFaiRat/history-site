@@ -2,12 +2,6 @@ import { Link } from 'react-router-dom';
 import { events } from '../data/events.js';
 import { getCityById } from '../data/cities.js';
 import HeroGallery from '../components/HeroGallery';
-// ...
-<div className="timeline-page">
-  <h1>Хронология войны</h1>
-  <HeroGallery />
-  {/* ниже — вкладки с датами, сделаем их следующим шагом */}
-</div>
 
 export default function TimelinePage() {
   const sorted = [...events].sort((a, b) => a.date.localeCompare(b.date));
@@ -19,6 +13,9 @@ export default function TimelinePage() {
         Ключевые события 1941–1945 годов с привязкой к городам-героям. Каждая
         запись ведёт в раздел соответствующего города.
       </p>
+
+      <HeroGallery />
+
       <ol className="timeline">
         {sorted.map((e) => {
           const city = getCityById(e.cityId);
@@ -31,7 +28,9 @@ export default function TimelinePage() {
                 <strong>{e.title}</strong>
                 <p>{e.description}</p>
                 {city && (
-                  <Link to={`/cities/${city.id}`}>★ {city.name} →</Link>
+                  <Link className="timeline__link" to={`/cities/${city.id}`}>
+                    ★ {city.name} →
+                  </Link>
                 )}
               </div>
             </li>
