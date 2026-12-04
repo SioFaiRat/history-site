@@ -325,11 +325,11 @@ h1, h2, h3, h4, h5, h6 {
   flex-grow: 1;
 }
 
-/* Сетка видео */
+/* Сетка видео — одно видео на строку, максимальный размер */
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-  gap: 20px;
+  grid-template-columns: 1fr; /* Одна колонка на всю ширину */
+  gap: 30px;
   margin-top: 16px;
 }
 
@@ -342,7 +342,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .video-card h3 {
   margin: 12px 0 8px;
-  font-size: 16px;
+  font-size: 18px;
   color: #d4af37;
 }
 
@@ -354,7 +354,8 @@ h1, h2, h3, h4, h5, h6 {
 .video-card iframe {
   border-radius: 4px;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: 500px; /* Фиксированная высота вместо aspect-ratio */
+  max-height: 70vh; /* Не больше 70% высоты экрана */
 }
 
 /* Маркеры на карте */
