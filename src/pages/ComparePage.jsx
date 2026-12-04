@@ -7,7 +7,7 @@ const MAX_DAYS = 1100;
 export default function ComparePage() {
   const rows = cities.map((city) => {
     const heroes = getHeroesByCity(city.id);
-    const days = city.defenseDays || 0;
+    const days = city.facts?.defenseDays || 0;
     return { city, heroes: heroes.length, days };
   });
 
