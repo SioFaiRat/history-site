@@ -34,7 +34,7 @@ export const videosByCity = {
     {
       id: 'stalingrad-battle',
       title: 'Сталинградская битва',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // НАЙТИ
+      embedUrl: 'https://rutube.ru/play/embed/21be9ea959c84793660ef337d80e37e6', // НАЙТИ
       source: 'VK Видео'
     }
   ],
@@ -124,7 +124,7 @@ export const videosByCity = {
     {
       id: 'smolensk-battle',
       title: 'Смоленское сражение 1941',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // НАЙТИ
+      embedUrl: 'https://rutube.ru/play/embed/c5738733dcb3daad9fb4f538ca88d588', // НАЙТИ
       source: 'VK Видео'
     }
   ]
