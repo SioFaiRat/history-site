@@ -5,7 +5,8 @@ export const videosByCity = {
       id: 'brest-fortress',
       title: 'Оборона Брестской крепости',
       embedUrl: 'https://rutube.ru/play/embed/8815f88e0ff2058b70fd26501b9d1376', // ← твоя ссылка, замени на нужную
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -15,7 +16,8 @@ export const videosByCity = {
       id: 'moscow-battle',
       title: 'Битва за Москву 1941-1942',
       embedUrl: 'https://rutube.ru/play/embed/0bbd3693df190119fc2b47a035c97f04', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -25,7 +27,8 @@ export const videosByCity = {
       id: 'leningrad-blockade',
       title: 'Блокада Ленинграда',
       embedUrl: 'https://rutube.ru/play/embed/f7a58910afc26a6e6f0b438da81e8aa6', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -35,7 +38,8 @@ export const videosByCity = {
       id: 'stalingrad-battle',
       title: 'Сталинградская битва',
       embedUrl: 'https://rutube.ru/play/embed/21be9ea959c84793660ef337d80e37e6', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -45,7 +49,8 @@ export const videosByCity = {
       id: 'sevastopol-defense',
       title: 'Оборона Севастополя 1941-1942',
       embedUrl: 'https://rutube.ru/play/embed/2800d2233f992a7c8ad92eeb6527b824', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -55,7 +60,8 @@ export const videosByCity = {
       id: 'odessa-defense',
       title: 'Оборона Одессы 1941',
       embedUrl: 'https://rutube.ru/play/embed/42332ed2c5dd2e2b7c78fee9c7990edb', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -65,7 +71,8 @@ export const videosByCity = {
       id: 'kiev-liberation',
       title: 'Освобождение Киева 1943',
       embedUrl: 'https://rutube.ru/play/embed/99719d373f3c0b318d6877973b35bb3a', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -75,7 +82,8 @@ export const videosByCity = {
       id: 'kerch-adjimushkay',
       title: 'Аджимушкайские каменоломни',
       embedUrl: 'https://rutube.ru/play/embed/81d62e1f3c4d332ab3a910681362d5ba', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -84,8 +92,9 @@ export const videosByCity = {
     {
       id: 'malaya-zemlya',
       title: 'Малая земля',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // НАЙТИ
-      source: 'VK Видео'
+      embedUrl: 'https://rutube.ru/play/embed/shorts/ca71499f428e143bd57e6413c1c77321', // НАЙТИ
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -95,7 +104,8 @@ export const videosByCity = {
       id: 'minsk-liberation',
       title: 'Освобождение Минска 1944',
       embedUrl: 'https://rutube.ru/play/embed/c10c6423f2a6b2a99b05c2971542115a', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -104,8 +114,9 @@ export const videosByCity = {
     {
       id: 'tula-defense',
       title: 'Оборона Тулы 1941',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // НАЙТИ
-      source: 'VK Видео'
+      embedUrl: 'https://rutube.ru/play/embed/9921cd329680d2131db489c31e6a36d2', // НАЙТИ
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -115,7 +126,8 @@ export const videosByCity = {
       id: 'murmansk-defense',
       title: 'Оборона Мурманска',
       embedUrl: 'https://rutube.ru/play/embed/3b665325183dca50a95237dd956da12c', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ],
 
@@ -125,7 +137,8 @@ export const videosByCity = {
       id: 'smolensk-battle',
       title: 'Смоленское сражение 1941',
       embedUrl: 'https://rutube.ru/play/embed/c5738733dcb3daad9fb4f538ca88d588', // НАЙТИ
-      source: 'VK Видео'
+      isShorts: true,
+      source: 'Rutube'
     }
   ]
 };
