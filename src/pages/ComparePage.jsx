@@ -36,13 +36,18 @@ export default function ComparePage() {
               <td>
                 <Link to={`/cities/${city.id}`}>★ {city.name}</Link>
               </td>
-              <td>
+              <td className="days-cell">
                 <span
                   className="defense-bar"
                   style={{ width: `${Math.min((days / MAX_DAYS) * 80, 80)}px` }}
                   title={`${days} дней`}
                 />
                 {days}
+                {city.defenseNote && (
+                  <span className="footnote-icon" title={city.defenseNote}>
+                    ⓘ
+                  </span>
+                )}
               </td>
               <td>{city.defenseStart || '—'}</td>
               <td>{city.defenseEnd || '—'}</td>
@@ -51,6 +56,10 @@ export default function ComparePage() {
           ))}
         </tbody>
       </table>
+
+      <p className="footnote-legend">
+        ⓘ — наведите на значок, чтобы увидеть пояснение к числу дней обороны
+      </p>
     </div>
   );
 }
