@@ -693,3 +693,57 @@ h1, h2, h3, h4, h5, h6 {
   border-color: var(--red-dark); 
 }
 
+/* Страница города — тёмный текст на бежевом фоне */
+.city-page {
+  color: #2b1d1d !important;
+}
+
+.city-page p,
+.city-page li,
+.city-page dt,
+.city-page dd,
+.city-page span,
+.city-page small {
+  color: #2b1d1d !important;
+}
+
+.city-page strong,
+.city-page b {
+  color: #1a0f0f !important;
+}
+
+/* Ссылки внутри страницы города оставляем красными */
+.city-page a {
+  color: var(--red) !important;
+}
+
+/* Заголовок города и подзаголовок — тёмные */
+.city-header h1,
+.city-header .modern-name {
+  color: #1a0f0f !important;
+}
+
+/* Вкладки — тёмные, активная — красная */
+.tab {
+  color: #2b1d1d !important;
+}
+
+.tab.active {
+  color: var(--red-dark) !important;
+  font-weight: bold;
+}
+
+/* Списки событий — тёмные */
+.event-list li {
+  color: #2b1d1d !important;
+}
+
+.event-list .event-date {
+  color: #5e1219 !important;
+  font-weight: bold;
+}
+
+/* Подпись "К карте всех городов" */
+.city-footer .back-link {
+  color: var(--red) !important;
+}
