@@ -54,7 +54,7 @@ export const videosByCity = {
     {
       id: 'odessa-defense',
       title: 'Оборона Одессы 1941',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // НАЙТИ
+      embedUrl: 'https://rutube.ru/play/embed/42332ed2c5dd2e2b7c78fee9c7990edb', // НАЙТИ
       source: 'VK Видео'
     }
   ],
