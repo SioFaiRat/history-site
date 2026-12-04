@@ -12,12 +12,12 @@ export const cities = [
     modernName: 'Москва',
     coordinates: [55.7558, 37.6173],
     defenseStart: '1941-09-30',
-    defenseEnd: '1941-12-05',
+    defenseEnd: '1942-04-20',
     awardDate: '1965-05-08',
     shortDescription:
       'Столица СССР, выдержавшая первый крупный удар вермахта. Битва за Москву стала первым стратегическим поражением Германии.',
     facts: {
-      defenseDays: 67,
+      defenseDays: ~200,
       keyEvents: ['Бородинское сражение 1941 (Можайск)', 'Парад 7 ноября 1941', 'Контрнаступление 5 декабря 1941'],
     },
   },
@@ -57,7 +57,7 @@ export const cities = [
     modernName: 'Севастополь',
     coordinates: [44.6154, 33.5286],
     defenseStart: '1941-10-30',
-    defenseEnd: '1942-07-04',
+    defenseEnd: '1944-05-09',
     awardDate: '1945-05-08',
     shortDescription:
       '250 дней обороны главной базы Черноморского флота. Город выдержал осаду с суши, моря и воздуха.',
@@ -72,7 +72,7 @@ export const cities = [
     modernName: 'Одесса',
     coordinates: [46.4846, 30.7226],
     defenseStart: '1941-08-05',
-    defenseEnd: '1941-10-16',
+    defenseEnd: '1944-04-10',
     awardDate: '1945-05-08',
     shortDescription:
       '73 дня героической обороны при полной изоляции с суши. Приморская армия держалась благодаря поддержке флота.',
@@ -87,12 +87,12 @@ export const cities = [
     modernName: 'Киев',
     coordinates: [50.4501, 30.5234],
     defenseStart: '1941-07-07',
-    defenseEnd: '1941-09-19',
+    defenseEnd: '1943-11-06',
     awardDate: '1945-05-08',
     shortDescription:
       'Более двух месяцев обороны Киева Юго-Западным фронтом. Освобождён 6 ноября 1943 года.',
     facts: {
-      defenseDays: 74,
+      defenseDays: 72,
       keyEvents: ['Киевская оборонительная операция', 'Освобождение 6 ноября 1943'],
     },
   },
@@ -102,12 +102,12 @@ export const cities = [
     modernName: 'Брест',
     coordinates: [52.0715, 23.6765],
     defenseStart: '1941-06-22',
-    defenseEnd: '1941-07-20',
+    defenseEnd: '1941-08-01',
     awardDate: '1965-05-08',
     shortDescription:
       'Приняла первый удар войны 22 июня 1941 года. Гарнизон держался без воды, продовольствия и связи.',
     facts: {
-      defenseDays: 30,
+      defenseDays: ~30,
       keyEvents: ['Первые часы войны', 'Надписи на стенах: «Я умираю, но не сдаюсь! Прощай, Родина»'],
     },
   },
@@ -116,13 +116,13 @@ export const cities = [
     name: 'Керчь',
     modernName: 'Керчь',
     coordinates: [45.3562, 36.4674],
-    defenseStart: '1941-10-18',
-    defenseEnd: '1942-05-19',
+    defenseStart: '1941-11-16',
+    defenseEnd: '1944-04-11',
     awardDate: '1973-09-14',
     shortDescription:
       'Оборона Керченско-Феодосийского десанта и подземная эпопея Аджимушкая, продолжавшаяся месяцами после падения города.',
     facts: {
-      defenseDays: 213,
+      defenseDays: ~213,
       keyEvents: ['Керченско-Феодосийская десантная операция (декабрь 1941)', 'Аджимушкай (май–октябрь 1942)'],
     },
   },
@@ -131,13 +131,13 @@ export const cities = [
     name: 'Новороссийск',
     modernName: 'Новороссийск',
     coordinates: [44.7235, 37.7687],
-    defenseStart: '1941-07-25',
+    defenseStart: '1942-09-11',
     defenseEnd: '1943-09-16',
     awardDate: '1973-09-14',
     shortDescription:
       '«Малая земля» — легендарный плацдарм, удержанный 225 дней и ставший отправной точкой освобождения города.',
     facts: {
-      defenseDays: 225,
+      defenseDays: 393,
       keyEvents: ['Десант на Малую землю (февраль 1943)', 'Освобождение города 16 сентября 1943'],
     },
   },
@@ -146,13 +146,13 @@ export const cities = [
     name: 'Минск',
     modernName: 'Минск',
     coordinates: [53.9006, 27.5590],
-    defenseStart: '1941-06-24',
+    defenseStart: '1941-06-28',
     defenseEnd: '1944-07-03',
     awardDate: '1974-06-26',
     shortDescription:
       'Столица БССР под оккупацией почти три года; центр одного из крупнейших партизанских движений. Освобождена в операции «Багратион».',
     facts: {
-      defenseDays: 1074,
+      defenseDays: ~1070,
       keyEvents: ['Оборона в первые дни войны', 'Партизанские формирования', 'Освобождение 3 июля 1944'],
     },
   },
@@ -161,7 +161,7 @@ export const cities = [
     name: 'Тула',
     modernName: 'Тула',
     coordinates: [54.1961, 37.6182],
-    defenseStart: '1941-10-24',
+    defenseStart: '1941-10-01',
     defenseEnd: '1941-12-05',
     awardDate: '1976-12-07',
     shortDescription:
@@ -177,12 +177,12 @@ export const cities = [
     modernName: 'Мурманск',
     coordinates: [68.9585, 33.0827],
     defenseStart: '1941-06-29',
-    defenseEnd: '1941-11-01',
+    defenseEnd: '1944-10-07',
     awardDate: '1985-05-06',
     shortDescription:
       'Незамерзающий порт — ворота союзных конвоев. Враг был остановлен в 30 км от города; ни один конвой не был потерян в основном порту.',
     facts: {
-      defenseDays: 125,
+      defenseDays: ~1000,
       keyEvents: ['Сирекко-Петсамо наступление противника', 'Северные конвои, «Полярная правда» о боях'],
     },
   },
@@ -191,13 +191,13 @@ export const cities = [
     name: 'Смоленск',
     modernName: 'Смоленск',
     coordinates: [54.7818, 32.0401],
-    defenseStart: '1941-07-06',
-    defenseEnd: '1941-09-28',
+    defenseStart: '1941-07-15',
+    defenseEnd: '1943-09-25',
     awardDate: '1985-05-06',
     shortDescription:
       'Смоленское сражение задержало наступление на Москву почти на два месяца и дало время подготовить оборону столицы.',
     facts: {
-      defenseDays: 85,
+      defenseDays: ~85,
       keyEvents: ['Смоленское оборонительное сражение', 'Рудня, Ельня; освобождение 25 сентября 1943'],
     },
   },
