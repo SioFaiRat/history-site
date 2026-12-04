@@ -1,18 +1,23 @@
 import { Link } from 'react-router-dom';
-import { cities } from '../data/cities.js';
-import { heroes } from '../data/heroes.js';
+import { cities } from '../data/cities';
+import { getHeroesByCity } from '../data/heroes';
 
-// Простая визуализация: столбцы длительности обороны + число героев в базе.
-const maxDays = Math.max(...cities.map((c) => c.facts.defenseDays));
+const MAX_DAYS = 1100; // для масштабирования полосок
 
 export default function ComparePage() {
+  const rows = cities.map((city) => {
+    const heroes = getHeroesByCity(city.id);
+    const days = city.defenseDays || 0;
+    return { city, heroes: heroes.length, days };
+  });
+
   return (
     <div className="compare-page">
       <h1>Сравнение городов-героев</h1>
       <p>
-        Сколько дней длилась оборона (или осада/оккупационный путь до
-        освобождения) каждого города и сколько Героев Советского Союза связано
-        с ним в нашей базе. Данные о героях пополняются через «Память народа».
+        Сколько дней длилась оборона (или осада/оккупационный путь до освобождения)
+        каждого города и сколько Героев Советского Союза связано с ним в нашей базе.
+        Данные о героях пополняются через «Память народа».
       </p>
 
       <table className="compare-table">
@@ -20,27 +25,26 @@ export default function ComparePage() {
           <tr>
             <th>Город</th>
             <th>Дни обороны</th>
-            <th style={{ width: '40%' }} />
             <th>Героев в базе</th>
           </tr>
         </thead>
         <tbody>
-          {cities.map((c) => {
-            const heroCount = heroes.filter((h) => h.cityId === c.id).length;
-            const pct = (c.facts.defenseDays / maxDays) * 100;
-            return (
-              <tr key={c.id}>
-                <td>
-                  <Link to={`/cities/${c.id}`}>★ {c.name}</Link>
-                </td>
-                <td>{c.facts.defenseDays}</td>
-                <td>
-                  <div className="bar" style={{ width: `${pct}%` }} title={`${c.facts.defenseDays} дн.`} />
-                </td>
-                <td>{heroCount}</td>
-              </tr>
-            );
-          })}
+          {rows.map(({ city, days, heroes }) => (
+            <tr key={city.id}>
+              <td>
+                <Link to={`/cities/${city.id}`}>★ {city.name}</Link>
+              </td>
+              <td>
+                <span
+                  className="defense-bar"
+                  style={{ width: `${Math.min((days / MAX_DAYS) * 80, 80)}px` }}
+                  title={`${days} дней`}
+                />
+                {days}
+              </td>
+              <td>{heroes}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>
