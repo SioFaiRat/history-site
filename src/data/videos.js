@@ -4,7 +4,7 @@ export const videosByCity = {
     {
       id: 'brest-fortress',
       title: 'Оборона Брестской крепости',
-      embedUrl: 'https://vk.com/video_ext.php?oid=-156272729&id=456239052', // ← твоя ссылка, замени на нужную
+      embedUrl: 'https://rutube.ru/play/embed/f7a58910afc26a6e6f0b438da81e8aa6', // ← твоя ссылка, замени на нужную
       source: 'VK Видео'
     }
   ],
