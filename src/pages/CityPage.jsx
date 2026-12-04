@@ -14,7 +14,6 @@ const TABS = [
   { id: 'heroes', label: 'Герои' },
   { id: 'monuments', label: 'Памятники' },
   { id: 'documents', label: 'Документы' },
-  { id: 'facts', label: 'Цифры и факты' },
   { id: 'commanders', label: 'Ключевые фигуры' },
   { id: 'videos', label: 'Видео' },
 ];
@@ -202,33 +201,6 @@ export default function CityPage() {
               ))
             )}
           </ul>
-        )}
-
-        {tab === 'facts' && (
-          <dl className="facts">
-            <div>
-              <dt>Период обороны</dt>
-              <dd>
-                {formatDate(city.defenseStart)} — {formatDate(city.defenseEnd)}
-              </dd>
-            </div>
-            <div>
-              <dt>Дней обороны</dt>
-              <dd>{defenseDays}</dd>
-            </div>
-            <div>
-              <dt>Героев в базе (Wikidata)</dt>
-              <dd>{heroes.length}</dd>
-            </div>
-            <div>
-              <dt>Памятников</dt>
-              <dd>{monuments.length}</dd>
-            </div>
-            <div>
-              <dt>Документов</dt>
-              <dd>{documents.length}</dd>
-            </div>
-          </dl>
         )}
 
         {tab === 'commanders' && (
