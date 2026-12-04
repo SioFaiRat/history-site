@@ -1,14 +1,12 @@
 import { Link } from 'react-router-dom';
 import { cities } from '../data/cities';
-import { getHeroesByCity } from '../data/heroes';
 
 const MAX_DAYS = 1100;
 
 export default function ComparePage() {
   const rows = cities.map((city) => {
-    const heroes = getHeroesByCity(city.id);
     const days = city.facts?.defenseDays || 0;
-    return { city, heroes: heroes.length, days };
+    return { city, days };
   });
 
   return (
@@ -16,8 +14,8 @@ export default function ComparePage() {
       <h1>Сравнение городов-героев</h1>
       <p>
         Сколько дней длилась оборона (или осада/оккупационный путь до освобождения)
-        каждого города и сколько Героев Советского Союза связано с ним в нашей базе.
-        Данные о героях пополняются через «Память народа».
+        каждого города. Данные сверены по указам о присвоении звания «Город-герой»
+        и материалам сайта kpk.kss45.ru.
       </p>
 
       <table className="compare-table">
@@ -27,11 +25,10 @@ export default function ComparePage() {
             <th>Дни обороны</th>
             <th>Начало</th>
             <th>Освобождение</th>
-            <th>Героев в базе</th>
           </tr>
         </thead>
         <tbody>
-          {rows.map(({ city, days, heroes }) => (
+          {rows.map(({ city, days }) => (
             <tr key={city.id}>
               <td>
                 <Link to={`/cities/${city.id}`}>★ {city.name}</Link>
@@ -51,7 +48,6 @@ export default function ComparePage() {
               </td>
               <td>{city.defenseStart || '—'}</td>
               <td>{city.defenseEnd || '—'}</td>
-              <td>{heroes}</td>
             </tr>
           ))}
         </tbody>
