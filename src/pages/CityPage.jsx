@@ -269,7 +269,8 @@ export default function CityPage() {
                     title={v.title}
                     frameBorder="0"
                     allowFullScreen
-                    style={{ width: '100%', aspectRatio: '16/9' }}
+                    className={v.isShorts ? 'shorts' : ''}
+                    style={{ width: '100%', aspectRatio: v.isShorts ? '9/16' : '16/9' }}
                   ></iframe>
                   <h3>{v.title}</h3>
                   <small>Источник: {v.source}</small>
