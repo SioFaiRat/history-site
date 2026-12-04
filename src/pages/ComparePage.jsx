@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { cities } from '../data/cities';
 import { getHeroesByCity } from '../data/heroes';
 
-const MAX_DAYS = 1100; // для масштабирования полосок
+const MAX_DAYS = 1100;
 
 export default function ComparePage() {
   const rows = cities.map((city) => {
@@ -25,6 +25,8 @@ export default function ComparePage() {
           <tr>
             <th>Город</th>
             <th>Дни обороны</th>
+            <th>Начало</th>
+            <th>Освобождение</th>
             <th>Героев в базе</th>
           </tr>
         </thead>
@@ -42,6 +44,8 @@ export default function ComparePage() {
                 />
                 {days}
               </td>
+              <td>{city.defenseStart || '—'}</td>
+              <td>{city.defenseEnd || '—'}</td>
               <td>{heroes}</td>
             </tr>
           ))}
