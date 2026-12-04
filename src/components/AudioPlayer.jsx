@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from 'react';
 const playlist = [
   { title: 'Катюша', file: '/audio/pesni_voennyh_let_-_katyusha.mp3' },
   { title: 'Смуглянка', file: '/audio/pesni_voennyh_let_-_smuglyanka_www.hotplayer.ru_.mp3' },
-  { title: 'В землянке', file: '/audio/pesnya_-_v_zemlyanke.mp3' },
+  { title: 'В землянке', file: '/audio/Марк Бернес - Землянка (hitmo.net).mp3' },
   { title: 'Священная война', file: '/audio/3._svyashchennaya_voyna_.mp3' },
 ];
 
