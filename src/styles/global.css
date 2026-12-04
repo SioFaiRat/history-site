@@ -1118,3 +1118,54 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 auto;
   display: block;
 }
+
+/* Карточки героев — светлый текст на тёмном фоне */
+.hero-card,
+.hero-card p,
+.hero-card span,
+.hero-card .hero-rank,
+.hero-card .hero-bio,
+.hero-card .hero-source,
+.hero-card__body {
+  color: #e8e6e3 !important;
+}
+
+.hero-card h3 {
+  color: #d4af37 !important;
+}
+
+/* Карточки памятников — светлый текст на тёмном фоне */
+.monument-card,
+.monument-card p,
+.monument-card span {
+  color: #e8e6e3 !important;
+}
+
+.monument-card h3 {
+  color: #d4af37 !important;
+}
+
+/* Карточки командиров — тёмный текст (у них светлый фон #ffffcc) */
+.commander-card,
+.commander-card p,
+.commander-card span,
+.commander-card .commander-role,
+.commander-card .commander-bio {
+  color: #2b1d1d !important;
+}
+
+.commander-card h3 {
+  color: #2b1d1d !important;
+}
+
+/* Видео-карточки — тоже тёмный фон */
+.video-card,
+.video-card p,
+.video-card span,
+.video-card small {
+  color: #e8e6e3 !important;
+}
+
+.video-card h3 {
+  color: #d4af37 !important;
+}
