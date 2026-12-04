@@ -14,13 +14,13 @@ export const monuments = [
       'Главный мемориал Сталинградской битвы. Скульптура «Родина-мать зовёт!» (1967, В. Вучетич) — 85 м с мечом. Объект ЮНЕСКО-номинации, символ Победы.',
     photoUrl: '/images/monuments/stalingrad.jpg',
   },
-   {
-    id: 'mamayev-kurgan',
+  {
+    id: 'volgograd-chekisty',
     name: 'Памятник сталинградским чекистам',
     cityId: 'volgograd',
-    coordinates: [48.7415, 44.5386],
+    coordinates: [48.7440, 44.5360],
     description:
-      '...',
+      'Памятник воинам-чекистам, защищавшим Сталинград в 1942 году. Открыт в 1975 году на площади Чекистов. Скульптурная композиция изображает бойцов НКВД в момент боя.',
     photoUrl: '/images/monuments/stalingrad2.webp',
   },
 
@@ -35,12 +35,12 @@ export const monuments = [
     photoUrl: '/images/monuments/brestskayakrepost.jpeg',
   },
   {
-    id: 'brest-fortress',
+    id: 'brest-museum',
     name: 'Музей обороны Брестской крепости',
     cityId: 'brest',
-    coordinates: [52.0600, 23.6836],
+    coordinates: [52.0620, 23.6850],
     description:
-      '...',
+      'Музей открыт в 1956 году в здании бывшего инженерного управления крепости. Экспозиция рассказывает о первых днях войны и героической обороне гарнизона.',
     photoUrl: '/images/monuments/brest.jpg',
   },
 
@@ -55,12 +55,12 @@ export const monuments = [
     photoUrl: '/images/monuments/leningrad.jpg',
   },
   {
-    id: 'piskaryovskoye',
+    id: 'leningrad-obelisk',
     name: 'Обелиск «Городу-герою Ленинграду»',
     cityId: 'leningrad',
-    coordinates: [59.9994, 30.3725],
+    coordinates: [59.9300, 30.3600],
     description:
-      '...',
+      '36-метровый обелиск на площади Восстания, открытый в 1985 году. На стелах изображены основные этапы блокады и обороны города.',
     photoUrl: '/images/monuments/leningrad2.webp',
   },
 
@@ -75,12 +75,12 @@ export const monuments = [
     photoUrl: '/images/monuments/sevastopol.jpg',
   },
   {
-    id: 'sapyun',
+    id: 'sevastopol-shtyk-parus',
     name: 'Обелиск «Штык-парус»',
     cityId: 'sevastopol',
-    coordinates: [44.5540, 33.6340],
+    coordinates: [44.6150, 33.5280],
     description:
-      '...',
+      'Монумент на набережной Севастополя, символизирующий мужество защитников города. Открыт в 1960-х годах.',
     photoUrl: '/images/monuments/sevastopol2.webp',
   },
 
@@ -95,12 +95,12 @@ export const monuments = [
     photoUrl: '/images/monuments/minsk.webp',
   },
   {
-    id: 'krepost-minsk',
+    id: 'minsk-masyukovshchina',
     name: 'Мемориальный комплекс «Масюковщина»',
     cityId: 'minsk',
-    coordinates: [53.8980, 27.5640],
+    coordinates: [53.9200, 27.5800],
     description:
-      '...',
+      'Мемориал на месте бывшего концлагеря Масюковщина, где погибли тысячи военнопленных и мирных жителей. Открыт в 1980-х годах.',
     photoUrl: '/images/monuments/minsk2.webp',
   },
 
@@ -115,12 +115,12 @@ export const monuments = [
     photoUrl: '/images/monuments/moscva2jpg.jpg',
   },
   {
-    id: 'kurgan-slavy-moscow',
-    name: 'Памятник маршалу Г.К.Жукову',
+    id: 'moscow-zhukov',
+    name: 'Памятник маршалу Г.К. Жукову',
     cityId: 'moscow',
-    coordinates: [55.7222, 37.5086],
+    coordinates: [55.7558, 37.6173],
     description:
-      '...',
+      'Конная статуя маршала Жукова на Манежной площади, открытая в 1995 году к 50-летию Победы. Скульптор В. Клыков.',
     photoUrl: '/images/monuments/moscow2.webp',
   },
 
@@ -177,12 +177,12 @@ export const monuments = [
     description: 'Мемориал в честь туляков, оборонявших город в 1941 году. Открыт в 1968 году.',
     photoUrl: '/images/monuments/tula.jpg',
   },
-   {
-    id: 'tula-monument-defenders',
+  {
+    id: 'tula-nebo',
     name: 'Мемориал «Защитникам неба Отечества»',
     cityId: 'tula',
     coordinates: [54.1961, 37.6182],
-    description: '...',
+    description: 'Мемориал в честь лётчиков, защищавших небо Тулы в 1941 году. Открыт в 2010-х годах.',
     photoUrl: '/images/monuments/tula2.webp',
   },
 
@@ -196,11 +196,11 @@ export const monuments = [
     photoUrl: '/images/monuments/kerch.jpg',
   },
   {
-    id: 'kerch-adjimushkay',
+    id: 'kerch-obelisk',
     name: 'Обелиск Славы',
     cityId: 'kerch',
     coordinates: [45.3562, 36.4674],
-    description: '...',
+    description: '24-метровый обелиск на горе Митридат, открытый в августе 1944 года. Первый памятник ВОВ на территории СССР. Рядом установлены три пушки.',
     photoUrl: '/images/monuments/kerch2.webp',
   },
 
