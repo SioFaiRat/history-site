@@ -1014,3 +1014,13 @@ h1, h2, h3, h4, h5, h6 {
 .hero p {
   animation: fadeUp 0.8s ease-out 0.2s both; /* задержка */
 }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
